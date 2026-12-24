@@ -29,12 +29,11 @@ Resimler bir sanal makineden. Sistem Türkçe ve İngilizce konuşur.
 
 ## Şu anki durum
 
-Sürüm **0.1**, geliştirme sürüyor.
+Sürüm **0.2**.
 
 * **Yalnızca sanal makinelerde** denendi. Gerçek bir bilgisayarda çalıştığını bildiren henüz yok.
-* Sistem imajı **henüz yayımlanmadı**, indirilecek bir kurulum ortamı da yok. Denemek isteyen Hale'yi kendisi derler:
-  [Derleme](docs/building.md).
-* Güncellemeleri imzalayacak anahtar daha oluşturulmadı: [Güncellemeler ve imza](docs/updates.md).
+* Güncellemeler imzalı olarak yayımlanıyor: [Güncellemeler ve imza](docs/updates.md).
+* İndirilecek bir kurulum ortamı henüz yok. Denemek isteyen Hale'yi kendisi derler: [Derleme](docs/building.md).
 
 İçinde ihtiyacın olan dosyalar bulunan bir bilgisayara kurma.
 

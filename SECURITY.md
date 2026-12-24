@@ -34,7 +34,7 @@ Please read this part, too.
 
 ## Supported versions
 
-None yet: 0.1 is in development and not published.
+The newest one. Corrections come as an update of the whole system.
 
 ## Reporting a problem
 

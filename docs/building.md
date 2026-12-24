@@ -27,7 +27,7 @@ when it ends: fetch what you need, and end it when you are done.
 As root in the terminal of the machine:
 
     mkdir -p /content/src && cd /content/src
-    for name in tooling image iso brand core desktop ui theme boot terminal center guard memo-package installer; do
+    for name in tooling image iso brand core desktop ui theme boot terminal center guard memo-package design apps installer; do
         git clone https://github.com/Hale-Linux/$name
     done
     bash tooling/colab/setup.sh          # skopeo, proot, xorriso …
@@ -37,7 +37,7 @@ Cargo fetches `ui` from GitHub while it builds `center` and `installer`.
 
 ## 2. The parts
 
-    bash tooling/colab/parts.sh brand core desktop ui theme boot terminal center guard memo-package
+    bash tooling/colab/parts.sh brand core desktop ui theme boot terminal center guard memo-package design apps
 
 They are built side by side. `memo-package` fetches Memo, applies its patches and takes longest. The log of each part is
 `/content/jobs/part-NAME.log`.
@@ -88,4 +88,4 @@ with the scripts above.
 
 ## Publishing
 
-Not done yet. How it will work: [Updates and signing](updates.md#signing).
+How a finished image is signed and reaches installed computers: [Updates and signing](updates.md#signing).

@@ -4,7 +4,7 @@
 
 ## Questions
 
-**Can I use Hale every day?** Not yet. Version 0.1 has only run in virtual machines, and there are no published updates.
+**Can I use Hale every day?** Not yet. So far it has only run in virtual machines.
 
 **Where can I download it?** Nowhere yet. You can [build](building.md) it.
 

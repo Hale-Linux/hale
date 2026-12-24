@@ -30,12 +30,11 @@ The pictures come from a virtual machine set to Turkish. The system speaks Turki
 
 ## Where it stands
 
-Version **0.1**, in development.
+Version **0.2**.
 
 * Tried **in virtual machines only**. Nobody has reported a run on a real computer yet.
-* The system image is **not published yet**, and there is no installation medium to download. Whoever wants to
-  try Hale builds it: [Building](docs/building.md).
-* The key that will sign updates does not exist yet: [Updates and signing](docs/updates.md).
+* Updates are published and signed: [Updates and signing](docs/updates.md).
+* There is no installation medium to download yet. Whoever wants to try Hale builds it: [Building](docs/building.md).
 
 Do not install it on a computer whose files you need.
 

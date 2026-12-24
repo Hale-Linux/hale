@@ -31,31 +31,33 @@ What comes from where:
 | the system, the desktop, Hale's programs, Memo | the image |
 | applications | Flathub, through *Discover* |
 
-Memo also has updates of its own, with a key of its own; the one in the image is the fallback. Nothing of it is published yet. More:
+Memo also has updates of its own, with a key of its own; the one in the image is the fallback. Nothing is published that way yet, so a newer Memo comes with the image. More:
 [Memo and other agents](memo.md#how-it-is-updated).
 
-## Today
+## What comes as an update?
 
-**The image is not published.** An installed Hale expects it at `ghcr.io/hale-linux/hale:45` and does not find
-anything there. So looking for updates does not bring any yet. In tests a registry of our own takes that place.
+All of Hale: its programs, the desktop, colours, settings, wallpapers, Memo, and an app that is new. Each of them has a layer of its
+own in the image. When only a setting has changed, only that small layer is fetched and not the rest of the system. The notes of each
+version are in the repository [image](https://github.com/Hale-Linux/image/releases).
+
+The files in your home folder and the settings that you changed stay as they are.
 
 ## Signing
 
-Planned, prepared and tried with a throwaway key, but **not switched on**: the real key does not exist yet.
+The image lies at `ghcr.io/hale-linux/hale:45` and is signed with Hale's key.
 
-* The public key will be in `signing/hale.pub` of the repository [image](https://github.com/Hale-Linux/image). As
-  soon as it lies there, the build adds a rule to the image: whatever comes from `ghcr.io/hale-linux` must carry this
-  signature, or it is refused.
-* As long as it is missing, such an image is accepted **without a signature**. That is why Hale must not be published
-  before.
-* In the test, an image without a signature and one signed by a stranger were refused, and the right one was accepted.
+* The public key is `signing/hale.pub` in the repository [image](https://github.com/Hale-Linux/image), and part of the image. Whatever
+  comes from `ghcr.io/hale-linux` must carry this signature, or it is refused.
+* A Hale that was built before 24 December 2026 does not know this rule and takes its first update without looking for a signature. The rule comes
+  with it.
+* In the test, an image without a signature and one signed by a stranger were refused.
 
-For the person who publishes:
+For the person who publishes, once the image is built:
 
-    skopeo generate-sigstore-key --output-prefix hale      # once; hale.pub and hale.private
-    skopeo login ghcr.io
-    bash /content/src/tooling/colab/publish-image.sh KEY PASSPHRASE-FILE
+    bash tooling/colab/release-image.sh IMAGE-FOLDER 0.3 NOTES.md
 
-`publish-image.sh` checks that the key belongs to the image and that no part is missing, signs, sends, and compares
-what arrived. The private key never goes into a repository. Whoever loses it can never again publish an update that
-installed computers accept.
+It gives the image to GitHub. The workflow there checks that the key belongs to the image and that no important part is missing, signs, sends,
+and compares what arrived. With `test` at the end the image goes to another name and reaches nobody.
+
+The private key never goes into a repository; it is in GitHub's encrypted store and on the owner's computer. Whoever loses it can never again
+publish an update that installed computers accept.
