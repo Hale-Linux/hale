@@ -67,3 +67,6 @@ Görünüşün de tek kaynağı var: her rengi, boyutu ve süreyi `brand/tokens.
 Kurulum ortamı, masaüstü olmayan küçük bir canlı sistemdir. Sayfaları `hale-installer` çizer, işi `hale-install` yapar; aralarında JSON konuşurlar ve
 motor sayfalar olmadan da kullanılabilir. Büyük ortam imajı da taşır ve onu `127.0.0.1` üzerinden sunar; böylece iki ortam da aynı yoldan
 kurar.
+
+*Planlanan:* giriş yapabilmek için ortamda Memo'nun küçük bir parçası bulunacak, en yeni Memo da kurulum bitmeden yeni sisteme indirilecek
+(`hale-memo-update`). Bkz. [Memo ve diğer yardımcılar](memo.md#nasıl-güncellenir).

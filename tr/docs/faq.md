@@ -10,6 +10,9 @@
 
 **Memo'yu kullanmak zorunda mıyım?** Hayır. Kurulumda *Sonra karar ver*'i seç. Memo kapalı kalır, gerisi çalışır.
 
+**Yerine Claude Code ya da OpenCode kullanabilir miyim?** Evet, başka bir program gibi kurarsın; istersen elle Memo'ya da bağlarsın. Kurulum bunu
+ileride kendisi sunacak: [Diğer yardımcılar](memo.md#diğer-yardımcılar-claude-code-opencode-ve-benzerleri).
+
 **Memo ücretli mi?** Ücretsiz seçenek ve bilgisayarında çalışan model için para ödemezsin. Kendi anahtarınla sağlayıcının koşullarına göre ödersin.
 
 **Hale benim hakkımda veri gönderir mi?** Hale'nin kendi programları istatistik göndermez. Memo'nun ne gönderdiği seçimine bağlı:
@@ -32,7 +35,7 @@ değişiklikten sonra açılmayabilir; önce buna nasıl hazırlanacağını ö�
 **"Yanına kur" çıkmıyor.** Bilgisayar UEFI ile açılmalı, disk GPT düzeninde olmalı ve hiçbir bölüme ait olmayan 30 GB yer bulunmalı.
 [Ayrıntısı](install.md#tüm-disk-ya-da-windowsun-yanı)
 
-**Kurulum ortamı açılırken ekran karanlık ya da bozuk.** İkinci satırı, *Güvenli kipte kur*'u seç. Olup biteni gösterir ve en basit görüntüyü kullanır.
+**Kurulum ortamı açılırken ekran karanlık ya da bozuk.** Menüsünden ikinci satırı seç. Olup biteni gösterir ve en basit görüntüyü kullanır.
 
 **Yeniden başlatınca kurulum yine açılıyor.** Kurulum ortamı hâlâ takılı. Çıkar.
 

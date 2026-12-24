@@ -66,11 +66,22 @@ Böyle bir yardımcı Hale'nin parçası değil, senin kurduğun bir programdır
 edinmekten vazgeçmiş değildir: parolanı yazarsan `sudo` kullanabilir. Bekçi onu izlemez. `haled`'den istedikleri aynı kurallara uyar ve
 aynı onay ekranına gelir; orada Hale'nin tanımadığı bir program olarak görünebilir.
 
-*Planlanan, üzerinde çalışılıyor:* bunları kurulumun Memo sayfasında seçebilmek, kurulan bir yardımcının Memo'ya kendiliğinden bağlanması ve
-Memo'ya ChatGPT ya da Claude aboneliğiyle girebilmek.
+*Planlanan, şu anda yapılıyor:*
+
+* Yardımcıları kurulumun Memo sayfasında seçebilmek. Seçilenler ilk girişten sonra, yapımcılarının kendi adresinden iner.
+* Kurulan bir yardımcının Memo'ya kendiliğinden bağlanması. Bağlantıyı sen kaldırırsan yeniden kurulmaz.
+* Memo'yu yardımcı olarak hiç kullanmadan becerilerinden **yalnızca** böyle bir yardımcıyla yararlanmak. Kurulumda ayrı bir seçenek olacak; Memo
+  bunun için ne model ne de giriş isteyecek.
 
 ## Nasıl güncellenir?
 
-Memo sistem imajının bir parçasıdır. Kendini güncellemez: yeni sürümü sistemin yeni sürümüyle gelir, önceki sürüme dönünce Memo da
-eskisine döner. Sohbetlerin, hafızan ve ayarların `~/.memo` klasöründedir ve kalır. Bkz.
-[Güncellemeler ve imza](updates.md).
+**Bugün** Memo sistem imajının bir parçası. Yeni sürümü sistemin yeni sürümüyle gelir; önceki sürüme dönünce Memo da eskisine döner.
+
+**Planlanan, şu anda yapılıyor:** Memo'nun kendi güncellemeleri olacak. Böylece yeni bir Memo için ne yeni bir sistem ne de yeni bir kurulum
+ortamı gerekecek.
+
+* En yeni Memo, Hale kurulurken indirilecek, sonra da kendiliğinden güncellenecek.
+* İmajdaki Memo yedek olarak kalacak: internet yoksa ya da yeni sürüm açılmazsa o çalışacak.
+* Yalnızca Memo'nun kendi anahtarıyla imzalanmış sürümler kabul edilecek. Bu anahtar henüz yok, yayımlanmış bir şey de yok.
+
+Sohbetlerin, hafızan ve ayarların `~/.memo` klasöründedir, her durumda kalır. Bkz. [Güncellemeler ve imza](updates.md).

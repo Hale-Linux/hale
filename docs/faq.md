@@ -10,6 +10,9 @@
 
 **Do I have to use Memo?** No. Choose *Decide later* while installing. Memo then stays off, and everything else works.
 
+**Can I use Claude Code or OpenCode instead?** Yes, install it like any other program; by hand it can also be connected to Memo. The installer will
+offer this later: [Other agents](memo.md#other-agents-claude-code-opencode-and-the-like).
+
 **What does Memo cost?** The free choice and a model on your computer cost nothing. With a key of your own you pay the provider by its terms.
 
 **Does Hale send data about me?** Hale's own programs send no statistics. What Memo sends depends on your choice:
@@ -32,7 +35,7 @@ changing this can keep Windows from starting. Find out how to prepare it first.
 **"Install next to it" is not offered.** The computer must start with UEFI, the disk needs a GPT table and 30 GB that belong to no partition.
 [More](install.md#the-whole-disk-or-next-to-windows)
 
-**The screen stays dark or strange when starting the medium.** Choose the second entry, *Install in safe mode*. It shows what happens
+**The screen stays dark or strange when starting the medium.** Choose the second entry of its menu. It shows what happens
 and uses the simplest picture.
 
 **The installer opens again after the restart.** The medium is still in the computer. Take it out.

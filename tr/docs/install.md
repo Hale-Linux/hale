@@ -84,6 +84,13 @@ Yanında taşıdığın bir bilgisayar için iyi bir seçimdir. Disk parolası h
 | Bu bilgisayarda | model ilk girişten sonra iner ve burada çalışır; en az 8 GB bellek ister |
 | Sonra karar ver | Memo kapalı kalır, hiçbir yere bir şey göndermez |
 
+*Planlanan, şu anda yapılıyor:*
+
+* Memo'ya **kurulum sırasında** ChatGPT ya da Claude gibi bir abonelikle giriş yapmak: sayfa, telefonunda açacağın bir adres ve bir kod gösterecek.
+  İstersen girişi sonraya bırakabileceksin.
+* En yeni Memo'nun kurulum sırasında inmesi. İnternet yoksa kurulum ortamındaki kullanılacak.
+* Memo'yu yardımcı olarak kullanmak yerine Claude Code ya da OpenCode gibi *kendi yardımcınla kullanmak*.
+
 Seçimini istediğin zaman Memo'dan değiştirebilirsin. Devamı: [Memo ve diğer yardımcılar](memo.md).
 
 ## Kurulumdan sonra

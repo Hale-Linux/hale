@@ -69,11 +69,22 @@ An agent like that is a program of yours, not a part of Hale. It runs with your 
 more: it can use `sudo` if you type your password. The guard does not watch it. What it wants from `haled` goes by the same rules and to
 the same approval screen, there as a program Hale may not know.
 
-*Planned, in the works:* choosing them on the Memo page of the installer, connecting an agent to Memo by itself as soon as it is
-installed, and signing in to Memo with a ChatGPT or Claude subscription.
+*Planned, being built now:*
+
+* Choosing agents on the Memo page of the installer. They are then fetched from their makers after the first login.
+* Connecting an agent to Memo by itself as soon as it is installed. If you undo the connection, it stays undone.
+* Using Memo's abilities **only** through such an agent, without Memo as the assistant: a choice of its own in the installer, for which Memo
+  needs neither a model nor a sign-in.
 
 ## How it is updated
 
-Memo is part of the system image. It does not update itself: a new version comes with a new version of the
-system, and going back takes the older Memo along. Your chats, memory and settings are in `~/.memo` and stay. See
-[Updates and signing](updates.md).
+**Today** Memo is part of the system image. A new version comes with a new version of the system, and going back takes the older Memo
+along.
+
+**Planned, being built now:** Memo gets updates of its own, so that a new Memo needs neither a new system nor a new medium.
+
+* The newest Memo is fetched while Hale is being installed, and later by itself.
+* The Memo in the image stays as the fallback: for a computer without internet, or when a new version does not start.
+* Only versions signed with Memo's own key are accepted. That key does not exist yet, and nothing is published.
+
+Your chats, memory and settings are in `~/.memo` and stay in every case. See [Updates and signing](updates.md).

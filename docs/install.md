@@ -85,7 +85,14 @@ door.
 | On this computer | the model is downloaded after the first login and runs here; from 8 GB of memory |
 | Decide later | Memo stays off and sends nothing |
 
-You can change it at any time in Memo. More in [Memo and other agents](memo.md).
+*Planned, being built now:*
+
+* Signing in to Memo **during the installation**, with a subscription such as ChatGPT or Claude: the page shows an address and a code for your phone.
+  You can always put it off.
+* The newest Memo is fetched while installing. Without internet the one on the medium is used.
+* *Using Memo through my own agent*, such as Claude Code or OpenCode, instead of Memo as the assistant.
+
+You can change your choice at any time in Memo. More in [Memo and other agents](memo.md).
 
 ## After the installation
 
