@@ -55,6 +55,18 @@ bu bilgisayarda çalışan bir modeli seç. Hale ile gelen Memo kullanım verisi
 Bu bilgisayarda çalışan model bellek ister. Sunulanların en küçüğü 8 GB bellek ister, 3,7 GB iner. İlk soruyla yüklenir, çeyrek saat
 kullanılmazsa bellekten çıkar.
 
+## Yan panelde Claude ve Codex
+
+Yan panelin (Super+M) altında kimin yanıtladığı yazar. Ada tıklayınca Memo, Claude ve Codex listelenir. Henüz kurulu olmayanı aynı yerden,
+yapımcısının adresinden kurar, kendi hesabınla giriş yaparsın.
+
+* Başkasını seçince yeni bir sohbet başlar. Memo ile olan sohbetin Memo'da kalır, başka bir şirkete verilmez.
+* Ana yardımcı olarak seçtiğin, alanda ve yeni sohbetlerde yanıt verir. Onu buradan ya da Hale Merkezi'nden değiştirebilirsin.
+* Kim yanıtlarsa yanıtlasın, Memo arkada MCP ile bağlı kalır: hafıza, takvim, internette arama ve bu bilgisayarda yapılabilenler aynı
+  kurallarla ve aynı onay ekranıyla çalışır. Hafıza ortaktır; başka bir yardımcı da Memo'nun hakkında öğrendiklerini okuyabilir.
+* Claude'a yazdıkların Anthropic'e, Codex'e yazdıkların OpenAI'a gider.
+* Panelden sorduğunda kapalı bir alanda çalışırlar: dosyalarını ya da sistemi kendi başlarına değiştiremez, bunu ancak Memo üzerinden isterler.
+
 ## Diğer yardımcılar: Claude Code, OpenCode ve benzerleri
 
 Başka bir yardımcıyı tercih eden onu kullanabilir. **Hiçbiri kurulu gelmez.** Memo kendi becerilerini onlara MCP ile, yani bu tür

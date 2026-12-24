@@ -32,7 +32,7 @@ Bu bölümü de oku.
 
 ## Desteklenen sürümler
 
-Henüz yok: 0.1 geliştiriliyor ve yayımlanmadı.
+En yenisi. Düzeltmeler bütün sistemin güncellemesiyle gelir.
 
 ## Açık bildirmek
 

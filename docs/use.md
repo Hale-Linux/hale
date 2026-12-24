@@ -25,7 +25,8 @@ The ring at the start of the field shows how things are:
 | open | Waiting for you | you are asked something |
 | broken | Didn't work | open it to see why |
 
-Hale has two moods, night and day, and changes with the time of day.
+Hale has two moods, night and day, and changes with the time of day. Everything else can be changed as well:
+[Making Hale your own](design.md).
 
 ## The command field
 
@@ -40,12 +41,26 @@ Press **Meta** (the key with the Windows sign), or just type on the empty deskto
 | Keys | |
 |---|---|
 | Meta, Alt+Space or Alt+F2 | command field |
+| Meta+M | side panel |
 | Meta+A | Activity |
 | Meta+C | calendar |
 | Meta+Alt+P | walk along the line with Tab or the arrows |
 | Ctrl+Alt+Shift+Esc | approval screen |
 
-New apps come from *Discover*, or from Memo: "install VLC".
+New apps come from *Discover*, or from Memo: "install VLC". Those that come with Hale: [the small apps](apps.md).
+
+What you ask within two minutes after an answer goes on in the same chat; later a new one begins. To go back to the old one, begin with
+the word **continue**: "continue, and turn the sound down".
+
+## The side panel: longer talks
+
+**Meta+M** opens a panel on the left in which you talk to Memo. Your open windows stay usable, and **Esc** closes it.
+
+* Your chats are in a list, and a click changes between them. The two minutes do not matter here.
+* You can paste or drop pictures.
+* At the bottom it says whom you talk to. A click lets you choose another assistant, such as Claude or Codex, and make it your main
+  one. Memo stays connected behind it. A chat never changes its assistant; a new chat begins instead. More:
+  [Memo and other agents](memo.md).
 
 ## Activity: what has happened
 
@@ -95,6 +110,7 @@ Type "Hale" into the command field.
 |---|---|
 | Status | is everything fine, version, space, memory, firewall |
 | Updates | the version that runs, the next and the previous one |
+| Look | ready designs, night and day, the last changes, back to the default |
 | Memo | how much Memo may do; one switch takes its access to the system away at once |
 | History | everything that was done |
 | Help | makes a report about a problem; you read it first, and it is sent nowhere |

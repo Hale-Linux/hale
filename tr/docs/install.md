@@ -2,7 +2,7 @@
 
 *[English](../../docs/install.md) · [Genel bakış](../README.md)*
 
-Hale 0.1 şimdiye kadar yalnızca sanal makinelere kuruldu. Gerçek bir bilgisayarda ilk deneyen sen olursun; diski silinse
+Hale şimdiye kadar yalnızca sanal makinelere kuruldu. Gerçek bir bilgisayarda ilk deneyen sen olursun; diski silinse
 üzülmeyeceğin birini seç.
 
 ## İki kurulum ortamı
@@ -12,9 +12,9 @@ Hale 0.1 şimdiye kadar yalnızca sanal makinelere kuruldu. Gerçek bir bilgisay
 | Boyut | yaklaşık 0,4 GB | yaklaşık 2 GB |
 | Sistem | kurulurken iner, yaklaşık 1,5 GB | ortamın içinde |
 | İnternet | gerekir | gerekmez; uygulamalar ilk bağlantıda gelir |
-| Bugün çalışıyor mu? | yalnızca kendi imaj sunucunla, çünkü imaj **henüz yayımlanmadı** | evet |
+| Bugün çalışıyor mu? | evet | evet |
 
-Henüz indirilecek bir şey yok, ikisini de [derleyerek](building.md) elde edersin. Şimdilik büyüğünü kullan.
+İndirilecek bir kurulum ortamı henüz yok, ikisini de [derleyerek](building.md) elde edersin.
 
 ## USB belleğe yazmak
 

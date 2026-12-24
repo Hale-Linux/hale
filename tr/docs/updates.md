@@ -30,28 +30,32 @@ Ne nereden gelir?
 | sistem, masaüstü, Hale'nin programları, Memo | imajla |
 | uygulamalar | Flathub'dan, *Keşfet* ile |
 
-Memo'nun ayrıca kendi anahtarıyla imzalanan kendi güncellemeleri var; imajdaki Memo yedektir. Henüz bir şey yayımlanmadı. Ayrıntısı:
+Memo'nun ayrıca kendi anahtarıyla imzalanan kendi güncellemeleri var; imajdaki Memo yedektir. O yoldan henüz bir şey yayımlanmadı, yeni Memo şimdilik imajla gelir. Ayrıntısı:
 [Memo ve diğer yardımcılar](memo.md#nasıl-güncellenir).
 
-## Bugün
+## Ne değişirse gelir?
 
-**İmaj yayımlanmadı.** Kurulu bir Hale onu `ghcr.io/hale-linux/hale:45` adresinde arar, ama orada henüz bir şey yok. Bu yüzden güncelleme
-aramak şimdilik sonuç vermez. Denemelerde bu adresin yerini kendi sunucumuz tutar.
+Hale'nin her şeyi: programları, masaüstü, renkler, ayarlar, duvar kâğıtları, Memo ve yeni eklenen bir uygulama. Bunların her birinin imajda kendi
+katmanı var. Yalnızca bir ayar değiştiyse yalnızca o küçük katman iner, sistemin geri kalanı yeniden inmez. Yeni sürümlerin notları
+[image](https://github.com/Hale-Linux/image/releases) deposunda durur.
+
+Evindeki dosyalara ve kendi değiştirdiğin ayarlara dokunulmaz.
 
 ## İmza
 
-Tasarlandı, hazırlandı, geçici bir anahtarla denendi, ama **henüz devrede değil**: gerçek anahtar daha oluşturulmadı.
+İmaj `ghcr.io/hale-linux/hale:45` adresindedir ve Hale'nin anahtarıyla imzalıdır.
 
-* Açık anahtar [image](https://github.com/Hale-Linux/image) deposunda `signing/hale.pub` olarak duracak. Dosya oraya konunca derleme, imaja
-  bir kural ekler: `ghcr.io/hale-linux` adresinden gelen her şey bu imzayı taşımalıdır, taşımayan reddedilir.
-* Dosya yokken böyle bir imaj **imzasız da kabul edilir**. Hale bu yüzden anahtar olmadan yayımlanmamalı.
-* Denemede imzasız imaj da yabancı bir anahtarla imzalanmış olan da reddedildi, doğru imzalı olan kabul edildi.
+* Açık anahtar [image](https://github.com/Hale-Linux/image) deposunda `signing/hale.pub` olarak durur ve imajın içindedir. `ghcr.io/hale-linux`
+  adresinden gelen her şey bu imzayı taşımalıdır, taşımayan reddedilir.
+* 24 Aralık 2026'dan önce derlenmiş bir Hale bu kuralı bilmez, ilk güncellemesini imzaya bakmadan alır. Kural onunla birlikte gelir.
+* Denemede imzasız imaj da yabancı bir anahtarla imzalanmış olan da reddedildi.
 
-Yayımlayacak kişi için:
+Yayımlayacak kişi için, imaj derlendikten sonra:
 
-    skopeo generate-sigstore-key --output-prefix hale      # bir kez; hale.pub ve hale.private
-    skopeo login ghcr.io
-    bash /content/src/tooling/colab/publish-image.sh ANAHTAR PAROLA-DOSYASI
+    bash tooling/colab/release-image.sh İMAJ-KLASÖRÜ 0.3 NOTLAR.md
 
-`publish-image.sh` anahtarın bu imaja ait olduğunu ve hiçbir parçanın eksik olmadığını denetler, imzalar, gönderir ve karşıya ulaşanı karşılaştırır.
-Gizli anahtar hiçbir depoya konmaz. Onu kaybeden, kurulu bilgisayarların kabul edeceği bir güncellemeyi bir daha yayımlayamaz.
+Betik imajı GitHub'a verir. Oradaki iş akışı anahtarın bu imaja ait olduğunu ve önemli parçaların eksik olmadığını denetler, imzalar,
+gönderir ve karşıya ulaşanı karşılaştırır. Sonuna `test` yazılırsa imaj ayrı bir ada gider ve kimseye ulaşmaz.
+
+Gizli anahtar hiçbir depoya konmaz; GitHub'ın şifreli saklama yerinde ve sahibinin bilgisayarında durur. Onu kaybeden, kurulu bilgisayarların kabul
+edeceği bir güncellemeyi bir daha yayımlayamaz.

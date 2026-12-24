@@ -2,7 +2,7 @@
 
 *[Türkçe](../tr/docs/install.md) · [Overview](../README.md)*
 
-Hale 0.1 has been installed in virtual machines only. On a real computer you would be the first: use one whose
+Hale has been installed in virtual machines only. On a real computer you would be the first: use one whose
 disk you can lose.
 
 ## The two media
@@ -12,9 +12,9 @@ disk you can lose.
 | Size | about 0.4 GB | about 2 GB |
 | The system | is downloaded while installing, about 1.5 GB | is on the medium |
 | Internet | needed | not needed; apps follow with the first connection |
-| Works today | only with a registry of your own, because the image is **not published yet** | yes |
+| Works today | yes | yes |
 
-There is nothing to download yet. You get both by [building](building.md) them. For now, take the large one.
+There is no medium to download yet. You get both by [building](building.md) them.
 
 ## Onto a USB stick
 

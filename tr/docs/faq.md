@@ -4,7 +4,7 @@
 
 ## Sorular
 
-**Hale'yi her gün kullanabilir miyim?** Henüz değil. 0.1 sürümü yalnızca sanal makinelerde çalıştı ve yayımlanmış bir güncelleme yok.
+**Hale'yi her gün kullanabilir miyim?** Henüz değil. Şimdiye kadar yalnızca sanal makinelerde çalıştı.
 
 **Nereden indirebilirim?** Şimdilik hiçbir yerden. Kendin [derleyebilirsin](building.md).
 

@@ -26,7 +26,7 @@ işin bitince oturumu kapat.
 Makinenin terminalinde, root olarak:
 
     mkdir -p /content/src && cd /content/src
-    for name in tooling image iso brand core desktop ui theme boot terminal center guard memo-package installer; do
+    for name in tooling image iso brand core desktop ui theme boot terminal center guard memo-package design apps installer; do
         git clone https://github.com/Hale-Linux/$name
     done
     bash tooling/colab/setup.sh          # skopeo, proot, xorriso …
@@ -36,7 +36,7 @@ Makinenin terminalinde, root olarak:
 
 ## 2. Parçalar
 
-    bash tooling/colab/parts.sh brand core desktop ui theme boot terminal center guard memo-package
+    bash tooling/colab/parts.sh brand core desktop ui theme boot terminal center guard memo-package design apps
 
 Hepsi yan yana derlenir. `memo-package`, Memo'yu indirir ve yamalarını uygular; en uzun o sürer. Her parçanın kaydı `/content/jobs/part-AD.log`
 dosyasındadır.
@@ -87,4 +87,4 @@ derliyoruz.
 
 ## Yayımlamak
 
-Henüz yapılmadı. Nasıl olacağı: [Güncellemeler ve imza](updates.md#imza).
+Biten imaj nasıl imzalanır ve kurulu bilgisayarlara nasıl ulaşır: [Güncellemeler ve imza](updates.md#imza).
