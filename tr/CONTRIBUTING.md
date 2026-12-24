@@ -41,4 +41,4 @@ belirt.
 
 ## Lisans
 
-Katkıların [LICENSE.md](LICENSE.md) içindeki lisanslarla yayımlanır. Bunlar şimdilik öneri, son karar verilmedi.
+Katkıların [LICENSE.md](LICENSE.md) içindeki lisanslarla yayımlanır.

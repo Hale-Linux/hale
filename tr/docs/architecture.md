@@ -68,5 +68,6 @@ Kurulum ortamı, masaüstü olmayan küçük bir canlı sistemdir. Sayfaları `h
 motor sayfalar olmadan da kullanılabilir. Büyük ortam imajı da taşır ve onu `127.0.0.1` üzerinden sunar; böylece iki ortam da aynı yoldan
 kurar.
 
-Giriş yapabilmek için ortamda Memo'nun küçük bir parçası bulunur; en yeni Memo da kurulum bitmeden yeni sisteme iner
-(`hale-memo-update`). Bkz. [Memo ve diğer yardımcılar](memo.md#nasıl-güncellenir).
+İnternet varsa motor önce imaj deposuna sorar ve en yeni imajı kurar; ortam eski olsa da böyledir. Büyük ortamın taşıdığı imaj
+yedektir. Böylece Memo, uygulamalar ve ayarlar her zaman kurulan sistem kadar yenidir. Giriş yapabilmek için ortamda Memo'nun
+küçük bir parçası bulunur. Bkz. [Memo ve diğer yardımcılar](memo.md#nasıl-güncellenir).

@@ -41,4 +41,4 @@ mark what is planned.
 
 ## Licence
 
-What you contribute comes under the licences in [LICENSE.md](LICENSE.md). They are a proposal until Hale is public.
+What you contribute comes under the licences in [LICENSE.md](LICENSE.md).
