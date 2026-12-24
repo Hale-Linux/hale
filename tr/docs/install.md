@@ -86,8 +86,8 @@ Yanında taşıdığın bir bilgisayar için iyi bir seçimdir. Disk parolası h
 
 *Planlanan, şu anda yapılıyor:*
 
-* Memo'ya **kurulum sırasında** ChatGPT ya da Claude gibi bir abonelikle giriş yapmak: sayfa, telefonunda açacağın bir adres ve bir kod gösterecek.
-  İstersen girişi sonraya bırakabileceksin.
+* Memo'ya **kurulum sırasında** ChatGPT aboneliğinle giriş yapmak: sayfa, telefonunda açacağın bir adres ve bir kod gösterecek. İstersen girişi
+  sonraya bırakabileceksin. Claude aboneliğiyle giriş ilk oturumdan sonra olacak, çünkü Anthropic aboneliğe yalnızca kendi programı Claude Code'da izin veriyor.
 * En yeni Memo'nun kurulum sırasında inmesi. İnternet yoksa kurulum ortamındaki kullanılacak.
 * Memo'yu yardımcı olarak kullanmak yerine Claude Code ya da OpenCode gibi *kendi yardımcınla kullanmak*.
 

@@ -87,8 +87,8 @@ door.
 
 *Planned, being built now:*
 
-* Signing in to Memo **during the installation**, with a subscription such as ChatGPT or Claude: the page shows an address and a code for your phone.
-  You can always put it off.
+* Signing in to Memo **during the installation**, with a ChatGPT subscription: the page shows an address and a code for your phone. You can
+  always put it off. A Claude subscription follows after the first login, because Anthropic allows it only in its own program, Claude Code.
 * The newest Memo is fetched while installing. Without internet the one on the medium is used.
 * *Using Memo through my own agent*, such as Claude Code or OpenCode, instead of Memo as the assistant.
 
