@@ -58,6 +58,18 @@ and the like, take your own key or a model on this computer. Memo as shipped in 
 A model on this computer needs memory. The smallest one offered asks for 8 GB and is a download of 3.7 GB. It is
 loaded with the first question and let go when nobody has used it for a quarter of an hour.
 
+## Claude and Codex in the side panel
+
+At the bottom of the side panel (Super+M) stands who answers. A click on the name lists Memo, Claude and Codex; one that is not there yet
+can be installed from the same place, from its maker, and you sign in with your own account there.
+
+* Choosing another one begins a new chat. The chat with Memo stays with Memo and is not handed to another company.
+* The one marked as main answers in the field and in new chats. You can change it here and in Hale Center.
+* Whoever answers, Memo stays connected behind it through MCP: memory, calendar, web search, and what can be done with this computer,
+  by the same rules and with the same approval screen. The memory is shared, so another assistant can read what Memo has learned about you.
+* What you write to Claude goes to Anthropic, what you write to Codex goes to OpenAI.
+* Asked from the panel, they run confined: they cannot change your files or the system by themselves, only ask for it through Memo.
+
 ## Other agents: Claude Code, OpenCode and the like
 
 Whoever prefers another agent can use it. **None of them comes installed.** Memo lends them its abilities through
