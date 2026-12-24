@@ -86,8 +86,8 @@ This one holds documents only. The code is kept by subject; every repository bui
 | [iso](https://github.com/Hale-Linux/iso) | the installation medium |
 | [tooling](https://github.com/Hale-Linux/tooling) | build machine, test machines |
 
-For now all of them are private; the links work for members of the organisation.
+All of them are open to everybody.
 
 ## Licence
 
-Proposed, and open to change until Hale is public: code GPL-3.0-or-later, documents CC BY-SA 4.0; Memo is a project of its own under AGPL-3.0-or-later. Details and full texts: [LICENSE.md](LICENSE.md).
+Proposed, the owner has not decided yet: code GPL-3.0-or-later, documents CC BY-SA 4.0; Memo is a project of its own under AGPL-3.0-or-later. Details and full texts: [LICENSE.md](LICENSE.md).

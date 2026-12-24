@@ -2,7 +2,7 @@
 
 *[Türkçe](tr/CONTRIBUTING.md)*
 
-Hale is private and in development. These rules hold for everybody who has access, and will hold later as well.
+Hale is open to everybody and in development. These rules hold for all who take part.
 
 ## Reporting
 

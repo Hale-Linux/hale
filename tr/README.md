@@ -85,8 +85,8 @@ Bu depoda yalnızca belgeler var. Kod, konusuna göre ayrı depolarda durur; her
 | [iso](https://github.com/Hale-Linux/iso) | kurulum ortamı |
 | [tooling](https://github.com/Hale-Linux/tooling) | derleme makinesi, deneme makineleri |
 
-Depoların hepsi şimdilik özel; bağlantılar yalnızca organizasyonun üyelerinde açılır.
+Depoların hepsi herkese açık.
 
 ## Lisans
 
-Öneri; Hale herkese açılana kadar değişebilir: kod GPL-3.0-or-later, belgeler CC BY-SA 4.0. Memo ayrı bir projedir ve AGPL-3.0-or-later ile dağıtılır. Ayrıntılar ve tam metinler: [LICENSE.md](LICENSE.md).
+Öneri, son karar henüz verilmedi: kod GPL-3.0-or-later, belgeler CC BY-SA 4.0. Memo ayrı bir projedir ve AGPL-3.0-or-later ile dağıtılır. Ayrıntılar ve tam metinler: [LICENSE.md](LICENSE.md).

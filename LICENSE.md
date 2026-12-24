@@ -2,7 +2,7 @@
 
 *[Türkçe](tr/LICENSE.md)*
 
-This is a proposal. The owner of the project can change it as long as Hale is not public.
+This is a proposal, the owner of the project has not decided yet. Until then the code can be read by everybody, but no licence is granted.
 
 | What | Licence | Full text |
 |---|---|---|

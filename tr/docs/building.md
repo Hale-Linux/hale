@@ -32,8 +32,7 @@ Makinenin terminalinde, root olarak:
     bash tooling/colab/setup.sh          # skopeo, proot, xorriso …
     bash tooling/colab/toolchains.sh     # Go, Rust, clang, Flutter
 
-Depolar şimdilik özel olduğu için git'e onları okuyabilen bir hesap gerekir. `center` ve `installer` derlenirken Cargo da `ui` deposunu GitHub'dan alır;
-git'in girişini kullanması için `CARGO_NET_GIT_FETCH_WITH_CLI=true` ayarla. Başkalarıyla paylaştığın bir makinede erişim anahtarı bırakma.
+`center` ve `installer` derlenirken Cargo `ui` deposunu GitHub'dan alır.
 
 ## 2. Parçalar
 

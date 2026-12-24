@@ -2,7 +2,7 @@
 
 *[English](../LICENSE.md)*
 
-Bu bir öneri. Hale herkese açılana kadar projenin sahibi değiştirebilir.
+Bu bir öneri, projenin sahibi henüz karar vermedi. O zamana kadar kodu herkes okuyabilir, ama bir lisans verilmiş değildir.
 
 | Ne | Lisans | Tam metin (İngilizce) |
 |---|---|---|

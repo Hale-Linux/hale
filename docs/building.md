@@ -33,9 +33,7 @@ As root in the terminal of the machine:
     bash tooling/colab/setup.sh          # skopeo, proot, xorriso …
     bash tooling/colab/toolchains.sh     # Go, Rust, clang, Flutter
 
-The repositories are private for now, so git needs an account that may read them. Cargo fetches `ui` from GitHub as
-well while it builds `center` and `installer`; set `CARGO_NET_GIT_FETCH_WITH_CLI=true` to let it use git's login. Do not
-leave a token on a machine you share.
+Cargo fetches `ui` from GitHub while it builds `center` and `installer`.
 
 ## 2. The parts
 

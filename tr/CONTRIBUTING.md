@@ -2,7 +2,7 @@
 
 *[English](../CONTRIBUTING.md)*
 
-Hale şu anda özel ve geliştiriliyor. Buradaki kurallar erişimi olan herkes için geçerli, sonra da geçerli kalacak.
+Hale herkese açık ve geliştiriliyor. Buradaki kurallar katkı veren herkes için geçerli.
 
 ## Bildirmek
 
@@ -41,4 +41,4 @@ belirt.
 
 ## Lisans
 
-Katkıların [LICENSE.md](LICENSE.md) içindeki lisanslarla yayımlanır. Hale herkese açılana kadar bunlar bir öneridir.
+Katkıların [LICENSE.md](LICENSE.md) içindeki lisanslarla yayımlanır. Bunlar şimdilik öneri, son karar verilmedi.
