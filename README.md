@@ -83,6 +83,7 @@ This one holds documents only. The code is kept by subject; every repository bui
 | [installer](https://github.com/Hale-Linux/installer) | the installer: engine and screens |
 | [iso](https://github.com/Hale-Linux/iso) | the installation medium |
 | [tooling](https://github.com/Hale-Linux/tooling) | build machine, test machines |
+| [agents](https://github.com/Hale-Linux/agents) | how AI agents work on Hale: rules, state of things, releases |
 
 All of them are open to everybody.
 

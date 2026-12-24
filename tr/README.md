@@ -82,6 +82,7 @@ Bu depoda yalnızca belgeler var. Kod, konusuna göre ayrı depolarda durur; her
 | [installer](https://github.com/Hale-Linux/installer) | kurulum programı: işi yapan motor ve ekranlar |
 | [iso](https://github.com/Hale-Linux/iso) | kurulum ortamı |
 | [tooling](https://github.com/Hale-Linux/tooling) | derleme makinesi, deneme makineleri |
+| [agents](https://github.com/Hale-Linux/agents) | yapay zekâ yardımcıları Hale üzerinde nasıl çalışır: kurallar, son durum, sürüm çıkarma |
 
 Depoların hepsi herkese açık.
 
