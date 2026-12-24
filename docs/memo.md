@@ -65,8 +65,9 @@ MCP, the common protocol for such tools: web search, calendar, memory, skills. C
 
     memo mcp install claude-code        # or codex, opencode, gemini, cursor, vscode, zed …
 
-An agent like that is a program of yours. It has your rights, and the levels above do not bind it as they bind Memo. When it
-wants something from `haled`, the same approval screen asks you, with its name or as an *unknown program*.
+An agent like that is a program of yours, not a part of Hale. It runs with your rights and, unlike Memo, has not given up gaining
+more: it can use `sudo` if you type your password. The guard does not watch it. What it wants from `haled` goes by the same rules and to
+the same approval screen, there as a program Hale may not know.
 
 *Planned, in the works:* choosing them on the Memo page of the installer, connecting an agent to Memo by itself as soon as it is
 installed, and signing in to Memo with a ChatGPT or Claude subscription.
