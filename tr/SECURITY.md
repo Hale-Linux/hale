@@ -23,12 +23,11 @@ Bunların çevresinde: SELinux ve güvenlik duvarı açık, uzaktan giriş kapal
 Bu bölümü de oku.
 
 * **Bekçi bugün yalnızca izliyor.** Varsayılanı `watch`: listesindekileri yazar, hiçbirini engellemez. Engelleyen `enforce` kipi var, ama varsayılan değil.
-* **Güncellemeler henüz imzalı değil.** Bkz. [Güncellemeler ve imza](docs/updates.md#imza).
 * **Kendi dosyaların Memo'ya açık.** Zaten bunun için var. Ne onay ekranı ne bekçi onların hepsini Memo'dan korur.
 * ***Serbest* düzeyinde** Memo, geri alınamayan ve korunan işler dışında sistemi sormadan değiştirir.
 * Flathub dışından **kendi kurduğun programlar** senin haklarınla çalışır.
 * **Disk şifrelenmemişse** bilgisayarı ele geçiren diski okuyabilir. `/boot` hiçbir zaman şifrelenmez.
-* **Hale'yi dışarıdan kimse incelemedi.** Yalnızca sanal makinelerde denendi.
+* **Henüz bağımsız bir güvenlik incelemesi yapılmadı.**
 
 ## Desteklenen sürümler
 

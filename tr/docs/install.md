@@ -2,8 +2,7 @@
 
 *[English](../../docs/install.md) · [Genel bakış](../README.md)*
 
-Hale şimdiye kadar yalnızca sanal makinelere kuruldu. Gerçek bir bilgisayarda ilk deneyen sen olursun; diski silinse
-üzülmeyeceğin birini seç.
+Hale beta aşamasında. Başlamadan önce dosyalarını yedekle.
 
 ## İki kurulum ortamı
 
@@ -12,9 +11,8 @@ Hale şimdiye kadar yalnızca sanal makinelere kuruldu. Gerçek bir bilgisayarda
 | Boyut | yaklaşık 0,4 GB | yaklaşık 2 GB |
 | Sistem | kurulurken iner, yaklaşık 1,5 GB | ortamın içinde |
 | İnternet | gerekir | gerekmez; uygulamalar ilk bağlantıda gelir |
-| Bugün çalışıyor mu? | evet | evet |
 
-İndirilecek bir kurulum ortamı henüz yok, ikisini de [derleyerek](building.md) elde edersin.
+Kurulum ortamı eskimez: internet varsa ikisi de en yeni Hale'yi, en yeni Memo, uygulamalar ve ayarlarla kurar.
 
 ## USB belleğe yazmak
 
@@ -27,8 +25,7 @@ Bellekteki her şey silinir. Linux'ta:
 `/dev/sdX` belleğin tamamıdır, `/dev/sdX1` gibi bir bölümü değil. Derleme, `.sha256` dosyasına derleme makinesindeki yolu
 yazar; denetim dosyayı bulamazsa sayıyı gözle karşılaştır.
 
-Kurulum ortamı USB bellek, CD, UEFI, Secure Boot ve BIOS için hazırlanır; ortamı denetleyen test hepsine tek tek bakar. Sanal
-makinedeki denemelerde ise CD olarak açılıyor. Gerçek bir USB bellekle henüz denenmedi.
+Kurulum ortamı USB bellek, CD, UEFI, Secure Boot ve BIOS için hazırlanır; ortamı denetleyen test hepsine tek tek bakar.
 
 Sanal makinede denemek için: [Testler](testing.md#elle-denemek).
 
@@ -66,8 +63,7 @@ Windows, Hale'nin açılış menüsünde görünür. BitLocker ile şifreliyse m
 anahtarını sorar; o zaman Windows'u bilgisayarın kendi açılış menüsünden başlat. Bir şeyi değiştirmeden önce bu anahtar elinin
 altında olsun.
 
-Ne kadarı denendi: Windows'lu bir disk gibi bölünmüş, NTFS bölümü ve Windows'un açılış programı yerine geçen bir program bulunan
-disklerle. Gerçek bir Windows'la denenmedi. Önce yedek al.
+Önce Windows'u ve dosyalarını yedekle.
 
 ## Şifreleme
 
@@ -89,9 +85,8 @@ Yanında taşıdığın bir bilgisayar için iyi bir seçimdir. Disk parolası h
 
 Claude aboneliğiyle giriş ilk oturumdan sonra yapılır, çünkü Anthropic aboneliğe yalnızca kendi programı Claude Code'da izin veriyor. ChatGPT'ye giriş
 OpenAI'ın değil, Memo'yla gelen bağımsız bir programın üzerinden yapılır; şirketler aboneliklerinin böyle kullanılmasını kısıtlayabilir.
-Gerçek bir hesapla sonuna kadar giriş henüz denenmedi.
 
-Yayımlandığında en yeni Memo da kurulum sırasında iner. İnternet yoksa imajdaki kullanılır.
+En yeni Memo, en yeni sistemle birlikte gelir. İnternet yoksa kurulum ortamındaki kullanılır.
 
 Seçimini istediğin zaman Memo'dan değiştirebilirsin. Devamı: [Memo ve diğer yardımcılar](memo.md).
 

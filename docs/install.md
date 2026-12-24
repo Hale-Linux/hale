@@ -2,8 +2,7 @@
 
 *[Türkçe](../tr/docs/install.md) · [Overview](../README.md)*
 
-Hale has been installed in virtual machines only. On a real computer you would be the first: use one whose
-disk you can lose.
+Hale is in beta. Back up your files before you begin.
 
 ## The two media
 
@@ -12,9 +11,8 @@ disk you can lose.
 | Size | about 0.4 GB | about 2 GB |
 | The system | is downloaded while installing, about 1.5 GB | is on the medium |
 | Internet | needed | not needed; apps follow with the first connection |
-| Works today | yes | yes |
 
-There is no medium to download yet. You get both by [building](building.md) them.
+A medium does not get old: with internet, both install the newest Hale, with the newest Memo, apps and settings.
 
 ## Onto a USB stick
 
@@ -28,7 +26,7 @@ Everything on the stick is erased. On Linux:
 build machine into the `.sha256` file; if the check does not find the medium, compare the number by eye.
 
 The medium is made for USB sticks, CDs, UEFI, Secure Boot and BIOS, and the check of the medium looks for each
-of them. The tests in virtual machines start it as a CD. A real stick has not been tried.
+of them.
 
 In a virtual machine: [Testing](testing.md#try-it-by-hand).
 
@@ -66,8 +64,7 @@ made smaller nor changed. It needs:
 Windows then appears in Hale's boot menu. If BitLocker encrypts it, it is left out, because it would ask for its
 recovery key; start it from the computer's own boot menu. Have that key at hand before you change anything.
 
-How far this is tested: with disks that were laid out like one with Windows, with an NTFS partition and a
-stand-in for the boot program. Not with a real Windows. Make a backup first.
+Make a backup of Windows and your files first.
 
 ## Encryption
 
@@ -90,9 +87,8 @@ door.
 
 A Claude subscription follows after the first login, because Anthropic allows it only in its own program, Claude Code. Signing in to ChatGPT
 goes through an independent program that comes with Memo, not through one of OpenAI; companies may restrict such use of a subscription.
-A finished sign-in with a real account has not been tried yet.
 
-The newest Memo is fetched while installing, once one is published. Without internet the one of the image is used.
+The newest Memo comes with the newest system. Without internet the one on the medium is used.
 
 You can change your choice at any time in Memo. More in [Memo and other agents](memo.md).
 

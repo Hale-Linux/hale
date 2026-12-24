@@ -84,11 +84,7 @@ aynı onay ekranına gelir; orada Hale'nin tanımadığı bir program olarak gö
 
 ## Nasıl güncellenir?
 
-Memo'nun kendi güncellemeleri var. Yeni bir Memo için ne yeni bir sistem ne de yeni bir kurulum ortamı gerekir.
-
-* En yeni Memo, Hale kurulurken iner; sonra da günde bir kez yenisi var mı diye bakılır. İnen sürüm, bilgisayarın bir sonraki açılışında kullanılır.
-* İmajdaki Memo yedektir: internet yoksa ya da yeni sürüm açılmazsa o çalışır.
-* Yalnızca Memo'nun kendi anahtarıyla imzalanmış sürümler kabul edilir. **Bu anahtar henüz yok, yayımlanmış bir şey de yok**; şimdilik herkes
-  imajdaki Memo'yu kullanır. Yol, tek kullanımlık bir anahtar ve kendi sunucumuzla denendi.
+Yeni Memo, öbür her şey gibi Hale güncellemesiyle gelir; kurulum ortamı da en yenisini kurar. Memo'nun deposunda bir etiket yeter.
+Ayrıntısı: [Yeni bir sürüm](updates.md#yeni-bir-sürüm).
 
 Sohbetlerin, hafızan ve ayarların `~/.memo` klasöründedir, her durumda kalır. Bkz. [Güncellemeler ve imza](updates.md).

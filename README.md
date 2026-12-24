@@ -26,17 +26,12 @@ the assistant: closed when all is well, open when something waits for you.
 | ![The command field by night](pictures/desktop-night-field.webp) The command field, by night | ![The bronze approval screen](pictures/approval.webp) The approval screen |
 | ![Summary page of the installer](pictures/installer-summary.webp) The last page before installing | ![Hale Center says that everything is fine](pictures/hale-merkezi.webp) Hale Center |
 
-The pictures come from a virtual machine set to Turkish. The system speaks Turkish and English.
+The system speaks Turkish and English.
 
-## Where it stands
+## Version
 
-Version **0.2**.
-
-* Tried **in virtual machines only**. Nobody has reported a run on a real computer yet.
-* Updates are published and signed: [Updates and signing](docs/updates.md).
-* There is no installation medium to download yet. Whoever wants to try Hale builds it: [Building](docs/building.md).
-
-Do not install it on a computer whose files you need.
+**0.2 beta.** Updates are signed and arrive by themselves: [Updates and signing](docs/updates.md). What is new in each version is
+under [Releases](https://github.com/Hale-Linux/image/releases). Back up your files before you install it.
 
 ## What it needs
 
@@ -58,11 +53,11 @@ itself needs 8 GB of memory or more; without one, Memo uses a model on the inter
 | [Making Hale your own](docs/design.md) | by saying it, from a picture, ready designs, back to the default |
 | [Small apps](docs/apps.md) | Send, Free Up Space, Backup, First Steps |
 | [Memo and other agents](docs/memo.md) | what they may do, who decides, where your words go |
-| [Updates and signing](docs/updates.md) | how a new version arrives and how it will be signed |
+| [Updates and signing](docs/updates.md) | how a new version arrives and how it is signed |
 | [Questions and troubles](docs/faq.md) | short answers |
 | [Architecture](docs/architecture.md) | the parts and how they talk to each other |
 | [Building](docs/building.md) | from the sources to an image and a medium |
-| [Testing](docs/testing.md) | what is tested, how, and what is not |
+| [Testing](docs/testing.md) | what is tested and how |
 | [Security](SECURITY.md) | the model, its limits, reporting a problem |
 | [Contributing](CONTRIBUTING.md) | how work is done here |
 
@@ -93,4 +88,4 @@ All of them are open to everybody.
 
 ## Licence
 
-Proposed, the owner has not decided yet: code GPL-3.0-or-later, documents CC BY-SA 4.0; Memo is a project of its own under AGPL-3.0-or-later. Details and full texts: [LICENSE.md](LICENSE.md).
+Code GPL-3.0-or-later, documents and artwork CC BY-SA 4.0. Memo is a project of its own under AGPL-3.0-or-later. Details and full texts: [LICENSE.md](LICENSE.md).

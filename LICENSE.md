@@ -2,17 +2,16 @@
 
 *[Türkçe](tr/LICENSE.md)*
 
-This is a proposal, the owner of the project has not decided yet. Until then the code can be read by everybody, but no licence is granted.
-
 | What | Licence | Full text |
 |---|---|---|
 | The code of Hale: the repositories of [Hale-Linux](https://github.com/Hale-Linux) | GPL-3.0-or-later | [GPL-3.0-or-later.txt](LICENSES/GPL-3.0-or-later.txt) |
-| The documents and pictures in this repository | CC BY-SA 4.0 | [CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt) |
-| Memo, and Hale's changes to it (`patches/` in `memo-package`) | AGPL-3.0-or-later | [AGPL-3.0-or-later.txt](LICENSES/AGPL-3.0-or-later.txt) |
+| The documents and pictures here and on the website, and the artwork in [brand](https://github.com/Hale-Linux/brand): logo, icons, wallpapers, sounds | CC BY-SA 4.0 | [CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt) |
+| Memo, and [memo-package](https://github.com/Hale-Linux/memo-package) with Hale's changes to it | AGPL-3.0-or-later | [AGPL-3.0-or-later.txt](LICENSES/AGPL-3.0-or-later.txt) |
 
 Good to know:
 
-* The other repositories carry no licence file yet. They get one when the choice is final.
+* In short: everybody may use, change and pass on Hale, also for money. Whoever passes on a changed Hale passes on its source under the same licence.
+* Every repository carries the text of its licence in `LICENSE`.
 * Fedora's packages, the applications from Flathub and the fonts keep the licences of their makers. The fonts
   embedded in `ui` are under the SIL Open Font License.
 * The texts are the official ones, unchanged: [GPL](https://www.gnu.org/licenses/gpl-3.0.txt) and

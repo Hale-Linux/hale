@@ -4,9 +4,10 @@
 
 ## Sorular
 
-**Hale'yi her gün kullanabilir miyim?** Henüz değil. Şimdiye kadar yalnızca sanal makinelerde çalıştı.
+**Hale'yi her gün kullanabilir miyim?** Hale beta aşamasında: kullanabilirsin, ama önemli dosyalarının bir yedeği olsun.
 
-**Nereden indirebilirim?** Şimdilik hiçbir yerden. Kendin [derleyebilirsin](building.md).
+**Yeni sürüm için yeni kurulum ortamı gerekir mi?** Hayır. Elindeki ortam internet varsa en yeni Hale'yi kurar, kurulu Hale de kendini
+günceller. Ayrıntısı: [Güncellemeler ve imza](updates.md).
 
 **Memo'yu kullanmak zorunda mıyım?** Hayır. Kurulumda *Sonra karar ver*'i seç. Memo kapalı kalır, gerisi çalışır.
 

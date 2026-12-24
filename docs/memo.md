@@ -87,11 +87,7 @@ the same approval screen, there as a program Hale may not know.
 
 ## How it is updated
 
-Memo has updates of its own, so that a new Memo needs neither a new system nor a new medium.
-
-* The newest Memo is fetched while Hale is being installed, and looked for once a day after that. It is used from the next start of the computer.
-* The Memo in the image is the fallback: for a computer without internet, or when a new version does not start.
-* Only versions signed with Memo's own key are accepted. **That key does not exist yet and nothing is published**, so for now everybody has
-  the Memo of the image. It was tried with a throwaway key and a server of our own.
+A new Memo comes with an update of Hale, like everything else, and the medium installs the newest one: a tag in the repository of Memo
+is enough. More: [A new version](updates.md#a-new-version).
 
 Your chats, memory and settings are in `~/.memo` and stay in every case. See [Updates and signing](updates.md).

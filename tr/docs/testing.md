@@ -14,7 +14,7 @@
 | Baştan sona kurulum | `tooling/vm/test-install.sh` | kurulum ortamından kurulu sisteme |
 | Kurulu sistem | `tooling/vm/check-system.sh` | içeriden: hizmetler, SELinux, güvenlik duvarı, haklar |
 
-GitHub'da kendiliğinden çalışan testler henüz yok; hepsi elle başlatılıyor.
+GitHub her sürümü derler, imajı ve Memo'yu dener; öbür testler elle başlatılır.
 
 ## Elle denemek
 
@@ -42,15 +42,8 @@ Makine boş belleğin yarısını alır (3 ile 8 GB arası), diski 40 GB'a kadar
 bitince makine yalnızca diskten yeniden açılır ve denetimler için açık kalır. `-bios` ve `-secureboot` başka türden bir bilgisayar açar. Windows'luya benzeyen
 bir disk için `vm/windows-disk.sh` dosyasına bak.
 
-## Ne denendi, ne denenmedi?
+## Sürüm çıkmadan önce
 
-| Sanal makinede denendi | Denenmedi |
-|---|---|
-| UEFI, BIOS, Secure Boot | gerçek bir bilgisayar, dizüstü ya da ekran kartı |
-| büyük ortamdan internetsiz kurulum | gerçek bir USB bellekten açmak |
-| şifreli disk | uyku, pil, parmak izi okuyucu, yazıcı |
-| yarım kalan açılış ve açılış menüsünden geri dönüş | aynı diskte gerçek bir Windows |
-| güncelleme ve imza; deneme sunucusu ve geçici bir anahtarla | asıl adresten güncelleme; o adreste henüz bir şey yok |
-| onaylamak, tuşu yeterince basılı tutmamak, vazgeçmek | dışarıdan birinin güvenlik incelemesi |
+Her sürüm yayımlanmadan önce bir diske kurulup bir kez açılır: [Güncellemeler ve imza](updates.md#yeni-bir-sürüm).
 
-Hale'yi gerçek bir bilgisayarda denersen anlatacakların çok değerli: Hale Merkezi'ndeki *Yardım* gerekeni toplar. Bkz. [Katkı](../CONTRIBUTING.md).
+Senin raporun da işe yarar: Hale Merkezi'ndeki *Yardım* gerekeni toplar. Bkz. [Katkı](../CONTRIBUTING.md).

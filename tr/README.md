@@ -25,17 +25,12 @@ kapalıdır, seni bekleyen bir şey varsa açılır.
 | ![Gece görünümünde komut alanı](../pictures/desktop-night-field.webp) Komut alanı, gece görünümü | ![Bronz onay ekranı](../pictures/approval.webp) Onay ekranı |
 | ![Kurulumun özet sayfası](../pictures/installer-summary.webp) Kurulumdan önceki son sayfa | ![Hale Merkezi her şeyin yolunda olduğunu söylüyor](../pictures/hale-merkezi.webp) Hale Merkezi |
 
-Resimler bir sanal makineden. Sistem Türkçe ve İngilizce konuşur.
+Sistem Türkçe ve İngilizce konuşur.
 
-## Şu anki durum
+## Sürüm
 
-Sürüm **0.2**.
-
-* **Yalnızca sanal makinelerde** denendi. Gerçek bir bilgisayarda çalıştığını bildiren henüz yok.
-* Güncellemeler imzalı olarak yayımlanıyor: [Güncellemeler ve imza](docs/updates.md).
-* İndirilecek bir kurulum ortamı henüz yok. Denemek isteyen Hale'yi kendisi derler: [Derleme](docs/building.md).
-
-İçinde ihtiyacın olan dosyalar bulunan bir bilgisayara kurma.
+**0.2 beta.** Güncellemeler imzalıdır ve kendiliğinden gelir: [Güncellemeler ve imza](docs/updates.md). Her sürümde nelerin
+değiştiği [Releases](https://github.com/Hale-Linux/image/releases) sayfasında. Kurmadan önce dosyalarını yedekle.
 
 ## Ne ister?
 
@@ -57,11 +52,11 @@ istersen en az 8 GB bellek gerekir; istemezsen Memo internetteki bir modeli kull
 | [Hale'yi kendine göre yapmak](docs/design.md) | söyleyerek, resim göstererek, hazır tasarımlar, varsayılana dönüş |
 | [Küçük uygulamalar](docs/apps.md) | Aktar, Yer Aç, Yedek, İlk Adımlar |
 | [Memo ve diğer yardımcılar](docs/memo.md) | neler yapabilirler, kim karar verir, yazdıkların nereye gider |
-| [Güncellemeler ve imza](docs/updates.md) | yeni sürüm nasıl gelir, nasıl imzalanacak |
+| [Güncellemeler ve imza](docs/updates.md) | yeni sürüm nasıl gelir, nasıl imzalanır |
 | [Sorular ve sorunlar](docs/faq.md) | kısa yanıtlar |
 | [Mimari](docs/architecture.md) | parçalar ve birbirleriyle nasıl konuştukları |
 | [Derleme](docs/building.md) | kaynak koddan imaja ve kurulum ortamına |
-| [Testler](docs/testing.md) | neyin nasıl denendiği, neyin denenmediği |
+| [Testler](docs/testing.md) | neyin nasıl denendiği |
 | [Güvenlik](SECURITY.md) | nasıl korunduğu, nerede korumadığı, açık bildirmek |
 | [Katkı](CONTRIBUTING.md) | burada nasıl çalışıldığı |
 
@@ -92,4 +87,4 @@ Depoların hepsi herkese açık.
 
 ## Lisans
 
-Öneri, son karar henüz verilmedi: kod GPL-3.0-or-later, belgeler CC BY-SA 4.0. Memo ayrı bir projedir ve AGPL-3.0-or-later ile dağıtılır. Ayrıntılar ve tam metinler: [LICENSE.md](LICENSE.md).
+Kod GPL-3.0-or-later, belgeler ve görseller CC BY-SA 4.0. Memo ayrı bir projedir ve AGPL-3.0-or-later ile dağıtılır. Ayrıntılar ve tam metinler: [LICENSE.md](LICENSE.md).

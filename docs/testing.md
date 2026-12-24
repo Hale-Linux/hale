@@ -14,7 +14,7 @@
 | A whole installation | `tooling/vm/test-install.sh` | from the medium to the installed system |
 | The installed system | `tooling/vm/check-system.sh` | run inside: services, SELinux, firewall, rights |
 
-There is no automatic run on GitHub yet; the tests are started by hand.
+GitHub builds every release and tests the image and Memo; the other tests are started by hand.
 
 ## Try it by hand
 
@@ -42,16 +42,8 @@ The machine gets half of the free memory, 3 to 8 GB, and a disk that grows up to
 The medium installs, the machine restarts from the disk alone and stays on for checks. `-bios` and `-secureboot` start another
 kind of computer. For a disk with a Windows look-alike see `vm/windows-disk.sh`.
 
-## What has been tried, and what not
+## Before a release
 
-| Tried in virtual machines | Not tried |
-|---|---|
-| UEFI, BIOS, Secure Boot | any real computer, laptop or graphics card |
-| installing without internet from the large medium | starting from a real USB stick |
-| encrypted disk | sleep, batteries, fingerprint readers, printers |
-| a broken start, and the way back through the boot menu | a real Windows on the same disk |
-| updating and signatures, with a test registry and a throwaway key | updates from the public address, which does not exist yet |
-| approving, holding the key too short, refusing | an independent security review |
+Every release is installed into a disk and started once before it is published: [Updates and signing](updates.md#a-new-version).
 
-If you try Hale on real hardware, your report is worth a lot: *Help* in Hale Center collects what is needed. See
-[Contributing](../CONTRIBUTING.md).
+Your own report helps too: *Help* in Hale Center collects what is needed. See [Contributing](../CONTRIBUTING.md).

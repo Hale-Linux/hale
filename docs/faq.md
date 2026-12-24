@@ -4,9 +4,10 @@
 
 ## Questions
 
-**Can I use Hale every day?** Not yet. So far it has only run in virtual machines.
+**Can I use Hale every day?** Hale is in beta: you can, but keep a copy of your important files.
 
-**Where can I download it?** Nowhere yet. You can [build](building.md) it.
+**Do I need a new medium for a new version?** No. The medium you have installs the newest Hale when there is internet, and an installed Hale
+updates itself. More: [Updates and signing](updates.md).
 
 **Do I have to use Memo?** No. Choose *Decide later* while installing. Memo then stays off, and everything else works.
 

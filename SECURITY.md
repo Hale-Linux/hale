@@ -25,12 +25,11 @@ Please read this part, too.
 
 * **The guard only watches today.** Its default is `watch`: it writes down what is on its list and refuses nothing. The mode `enforce` exists,
   but is not the default.
-* **Updates are not signed yet.** See [Updates and signing](docs/updates.md#signing).
 * **Your own files are open to Memo.** That is what it is for. Neither the approval screen nor the guard protects all of them from it.
 * **At the level *On its own*** Memo changes the system without asking, except for what cannot be undone or is protected.
 * **Programs you install yourself** outside of Flathub run with your rights.
 * **Without disk encryption** whoever has the computer can read the disk. `/boot` is never encrypted.
-* **Nobody from outside has reviewed Hale.** It was tried in virtual machines only.
+* **There has been no independent security review yet.**
 
 ## Supported versions
 
