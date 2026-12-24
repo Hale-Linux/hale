@@ -11,8 +11,9 @@ An **Ubuntu 24.04 machine on which you are root**, such as a Google Colab runtim
 container is needed. The scripts use fixed paths below `/content` and install packages, so do not run them on your own
 computer.
 
-They unpack and build in memory. Ours has 8 cores and 50 GB of memory; less has not been tried. Colab deletes a machine
-when it ends: fetch what you need, and end it when you are done.
+They unpack and build in memory. Ours has 8 cores and 50 GB of memory. With less, bind a folder on the disk to `/content/ram`: that is how
+the [release line](updates.md#a-new-version) builds on GitHub's machines with 4 cores and 16 GB, in a little over half an hour. Colab deletes a
+machine when it ends: fetch what you need, and end it when you are done.
 
 | Path | |
 |---|---|
@@ -33,7 +34,7 @@ As root in the terminal of the machine:
     bash tooling/colab/setup.sh          # skopeo, proot, xorriso …
     bash tooling/colab/toolchains.sh     # Go, Rust, clang, Flutter
 
-Cargo fetches `ui` from GitHub while it builds `center` and `installer`.
+Cargo fetches `ui` from GitHub while it builds `center`, `apps` and `installer`.
 
 ## 2. The parts
 
@@ -55,13 +56,17 @@ initramfs, runs `image/tests/image.sh` and bootc's own checks, and packs. The re
 
 ## 4. The medium
 
-    bash tooling/colab/parts.sh boot installer tooling
-    bash tooling/colab/build-iso.sh --full boot installer tooling
+    bash tooling/colab/parts.sh brand boot installer tooling memo-package
+    bash tooling/colab/build-iso.sh --full
     bash iso/tests/iso.sh /content/out/hale.iso
     bash iso/tests/iso.sh /content/out/hale-full.iso
 
 `hale.iso` downloads the system while installing. `hale-full.iso` carries the image from step 3 and needs no internet. Without
-`--full` only the small one is made. Continue with [Installing](install.md) or [Testing](testing.md#try-it-by-hand).
+`--full` only the small one is made. What `parts.sh` has made for the image already need not be made again. Continue with
+[Installing](install.md) or [Testing](testing.md#try-it-by-hand).
+
+A new medium is rarely needed: with internet every medium installs the newest Hale. It is time for one when the installer itself has changed, or
+when the image on it is so old that an installation without internet is no longer wise.
 
 ## One part alone
 
@@ -73,9 +78,9 @@ Every part has the same three targets:
 
 | Part | Needs |
 |---|---|
-| `brand`, `core`, `boot`, `terminal`, `tooling` | Go 1.27 |
+| `brand`, `core`, `boot`, `terminal`, `design`, `tooling` | Go 1.27 |
 | `desktop`, `theme` | Go 1.27; for the checks also Qt's tools and Plasma's modules |
-| `ui`, `center`, `installer` | Rust 1.90; `ui` also the headers of libinput, libudev, libxkbcommon and PAM |
+| `ui`, `center`, `apps`, `installer` | Rust 1.90; `ui` also the headers of libinput, libudev, libseat, libxkbcommon and PAM |
 | `guard` | Go and clang |
 | `memo-package` | Go, a C compiler, GTK 3 and Flutter |
 

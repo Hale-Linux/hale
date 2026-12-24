@@ -38,15 +38,18 @@ before the last page.**
 1. **Language and keyboard**, with a field to try the keys, and the time zone.
    ![Language and keyboard](../pictures/installer-language.webp)
    ![The same page in the light look](../pictures/installer-language-light.webp)
+2. **Appearance**: dark, light, or by the time of day.
    *Internet* follows only when there is no connection: Wi-Fi, a cable, or a phone connected with USB.
-2. **Disk.** You see what is on each disk and what will become of it.
+3. **Disk.** You see what is on each disk and what will become of it. With a single, empty disk there is nothing to ask, and the page is
+   left out; the summary names the disk, and there you can change it.
    ![The disk page](../pictures/installer-disk.webp)
-3. **Encryption**, see below.
-4. **You**: name, user name, password, name of the computer. The password may be skipped at the start of the
+4. **Encryption**, see below. This page comes on portable computers; on others the choice is beside the disk.
+5. **You**: name, user name, password, name of the computer. The password may be skipped at the start of the
    computer; for important things it is still asked.
-5. **Applications** from Flathub. Firefox is ticked. You can add and remove all of them later.
-6. **Memo**, see below.
-7. **Summary.** Hold Enter for two seconds, and the installation begins.
+6. **Your picture** for the login screen.
+7. **Applications** from Flathub. Firefox is ticked. You can add and remove all of them later.
+8. **Memo**, see below.
+9. **Summary.** Hold Enter for two seconds, and the installation begins.
    ![The summary](../pictures/installer-summary.webp)
 
 If it fails, the page offers to try again, with your answers still there, and to write the log to a USB stick.

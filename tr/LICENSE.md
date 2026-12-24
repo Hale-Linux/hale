@@ -11,7 +11,7 @@
 Bilmekte yarar var:
 
 * Kısacası: Hale'yi herkes kullanabilir, değiştirebilir ve dağıtabilir, para karşılığı da. Değiştirip dağıtan, kaynağını da aynı lisansla verir.
-* Her depoda lisansın metni `LICENSE` dosyasında durur.
+* Öteki depoların her birinde lisansın metni `LICENSE` dosyasında, bu depoda `LICENSES` klasöründe durur.
 * Fedora paketleri, Flathub'daki uygulamalar ve yazı tipleri kendi lisanslarıyla gelir. `ui` içine gömülü yazı tipleri SIL Open
   Font License altındadır.
 * Metinler resmî kaynaklarından, değiştirilmeden alındı: [GPL](https://www.gnu.org/licenses/gpl-3.0.txt) ve

@@ -45,13 +45,16 @@ gönder, kurulu her Hale onu alır.
 
     git tag -a v1.2.3 -m "Yenilikler" && git push origin v1.2.3
 
-1. `image` deposundaki [Release](https://github.com/Hale-Linux/image/actions/workflows/release.yml) iş akışı 15 dakikada bir bakar.
-2. İmajı en yeni etiketlerden derler, dener ve sanal makinede bir kez açar.
-3. İmzalar, sıradaki numarayla ve notlarıyla yayımlar.
-4. Bilgisayarlar onu yaklaşık bir saat içinde, *Güncelleme ara* denirse hemen bulur. Tek onay yeter, sonraki açılışta hazırdır.
+1. `image` deposundaki [Clock](https://github.com/Hale-Linux/image/actions/workflows/clock.yml) iş akışı on dakikada bir yeni etiket var mı diye bakar ve
+   [Release](https://github.com/Hale-Linux/image/actions/workflows/release.yml) iş akışını başlatır.
+2. O da imajı en yeni etiketlerden derler ve dener. Sanal makinede hem yeni Hale açılmalı hem de yayındaki Hale onu güncelleme olarak alıp yeniden
+   açılmalıdır.
+3. İmzalar, sıradaki numarayla ve notlarıyla yayımlar. Hepsi bir saatten biraz kısa sürer.
+4. Bilgisayarlar onu yaklaşık bir saat içinde kendiliğinden bulup indirir, *Güncelleme ara* denirse hemen. Sonraki açılışta o çalışır.
 
-Etiketsiz commit kimseye ulaşmaz. Bir şey ters giderse hiçbir şey yayımlanmaz, nedeni `image` deposuna kayıt olarak düşer. Yeni kurulum
-ortamı gerekmez: var olan, en yeni sürümü kurar.
+Etiketsiz commit kimseye ulaşmaz. Bir şey ters giderse bir kez daha denenir; yine olmazsa hiçbir şey yayımlanmaz, nedeni `image` deposuna kayıt olarak
+düşer. Bir hafta boyunca hiç etiket atılmazsa Hale yine de derlenir, çünkü Fedora o arada bir şeyler düzeltmiştir. Yeni kurulum ortamı gerekmez: var olan,
+en yeni sürümü kurar.
 
 ## İmza
 

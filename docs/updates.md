@@ -46,13 +46,16 @@ installed Hale gets it.
 
     git tag -a v1.2.3 -m "What is new" && git push origin v1.2.3
 
-1. The workflow [Release](https://github.com/Hale-Linux/image/actions/workflows/release.yml) in `image` looks every quarter of an hour.
-2. It builds the image from the newest tags, tests it, and starts it once in a virtual machine.
-3. It signs and publishes the image with the next number and its notes.
-4. Computers find it within about an hour, or at once with *Look for an update*. One approval, and it is there after the next restart.
+1. The workflow [Clock](https://github.com/Hale-Linux/image/actions/workflows/clock.yml) in `image` looks every ten minutes for a new tag and starts
+   [Release](https://github.com/Hale-Linux/image/actions/workflows/release.yml).
+2. That one builds the image from the newest tags and tests it. In a virtual machine the new Hale has to start, and the published one has to take it as an
+   update and start again.
+3. It signs and publishes the image with the next number and its notes. This takes a little less than an hour.
+4. Computers find it within about an hour and fetch it by themselves, or at once with *Look for an update*. After the next restart it runs.
 
-Commits without a tag reach nobody. When something fails, nothing is published and an issue in `image` says why. No new medium is
-needed: the one that exists installs the newest version.
+Commits without a tag reach nobody. When something fails it is tried once more; if it fails again, nothing is published and an issue in `image` says
+why. After a week without a tag Hale is built anyway, for what Fedora has repaired in the meantime. No new medium is needed: the one that exists installs
+the newest version.
 
 ## Signing
 

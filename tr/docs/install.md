@@ -37,14 +37,17 @@ Her sayfada tek soru var. Enter ilerletir, Esc geri götürür, Tab sayfanın i�
 1. **Dil ve klavye.** Tuşları deneyebileceğin bir alan ve saat dilimi de burada.
    ![Dil ve klavye](../../pictures/installer-language.webp)
    ![Aynı sayfa açık görünümde](../../pictures/installer-language-light.webp)
+2. **Görünüm**: karanlık, aydınlık ya da günün saatine göre.
    *İnternet* sayfası yalnızca bağlantı yoksa çıkar: Wi-Fi, kablo ya da USB ile bağlanan bir telefon.
-2. **Disk.** Her diskte ne olduğunu ve ona ne olacağını görürsün.
+3. **Disk.** Her diskte ne olduğunu ve ona ne olacağını görürsün. Bilgisayarda tek ve boş bir disk varsa sorulacak bir şey yoktur, sayfa
+   çıkmaz; özet sayfası diski yazar, oradan değiştirebilirsin.
    ![Disk sayfası](../../pictures/installer-disk.webp)
-3. **Şifreleme**, aşağıda anlatılıyor.
-4. **Sen**: adın, kullanıcı adın, parolan, bilgisayarın adı. İstersen açılışta parola sorulmaz; önemli işlerde yine sorulur.
-5. **Uygulamalar**, Flathub'dan. Firefox işaretli gelir. Hepsini sonradan da kurabilir, kaldırabilirsin.
-6. **Memo**, aşağıda anlatılıyor.
-7. **Özet.** Enter'ı iki saniye basılı tut, kurulum başlasın.
+4. **Şifreleme**, aşağıda anlatılıyor. Bu sayfa taşınabilir bilgisayarlarda çıkar; öbürlerinde seçim diskin yanındadır.
+5. **Sen**: adın, kullanıcı adın, parolan, bilgisayarın adı. İstersen açılışta parola sorulmaz; önemli işlerde yine sorulur.
+6. **Resmin**, giriş ekranı için.
+7. **Uygulamalar**, Flathub'dan. Firefox işaretli gelir. Hepsini sonradan da kurabilir, kaldırabilirsin.
+8. **Memo**, aşağıda anlatılıyor.
+9. **Özet.** Enter'ı iki saniye basılı tut, kurulum başlasın.
    ![Özet](../../pictures/installer-summary.webp)
 
 Kurulum tamamlanmazsa yeniden deneyebilirsin, cevapların durur. Kaydı bir USB belleğe yazdırabilirsin.

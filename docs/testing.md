@@ -13,6 +13,7 @@
 | The medium | `iso/tests/iso.sh` | does it start everywhere, is everything on it, is it small |
 | A whole installation | `tooling/vm/test-install.sh` | from the medium to the installed system |
 | The installed system | `tooling/vm/check-system.sh` | run inside: services, SELinux, firewall, rights |
+| An update, as a person takes it | `tooling/vm/test-update.sh` | logs in, takes the update in Hale Center, restarts, checks everything again |
 
 GitHub builds every release and tests the image and Memo; the other tests are started by hand.
 
@@ -44,6 +45,11 @@ kind of computer. For a disk with a Windows look-alike see `vm/windows-disk.sh`.
 
 ## Before a release
 
-Every release is installed into a disk and started once before it is published: [Updates and signing](updates.md#a-new-version).
+Before it is published, every version is installed into a disk and started, and the published Hale takes it as an update:
+[Updates and signing](updates.md#a-new-version).
+
+A finished medium is tried on GitHub's machines, without publishing anything: *Actions*, *Try*, *Run workflow* in the repository
+[image](https://github.com/Hale-Linux/image/actions/workflows/try.yml), with the address of the medium. It is installed without internet and then
+updated in Hale Center, installed with internet, and installed in English. A picture of every step is among the artifacts of the run.
 
 Your own report helps too: *Help* in Hale Center collects what is needed. See [Contributing](../CONTRIBUTING.md).

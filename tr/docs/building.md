@@ -10,8 +10,9 @@ Dört adım var: makineyi hazırla, parçaları derle, imajı oluştur, kurulum 
 **Root olduğun bir Ubuntu 24.04 makinesi** gerekir; örneğin bir Google Colab oturumu. Podman ya da ayrıcalıklı konteyner gerekmez. Betikler `/content`
 altında sabit yollar kullanır ve paket kurar; kendi bilgisayarında çalıştırma.
 
-Açma ve derleme bellekte yapılır. Bizim makinede 8 çekirdek ve 50 GB bellek var; daha azıyla denenmedi. Colab, oturum bitince makineyi siler: gerekeni indir,
-işin bitince oturumu kapat.
+Açma ve derleme bellekte yapılır. Bizim makinede 8 çekirdek ve 50 GB bellek var. Daha azı varsa diskteki bir klasörü `/content/ram` yoluna bağla:
+[sürüm hattı](updates.md#yeni-bir-sürüm) GitHub'ın 4 çekirdekli, 16 GB'lık makinelerinde böyle derler, yarım saatten biraz uzun sürer. Colab, oturum bitince
+makineyi siler: gerekeni indir, işin bitince oturumu kapat.
 
 | Yol | |
 |---|---|
@@ -32,7 +33,7 @@ Makinenin terminalinde, root olarak:
     bash tooling/colab/setup.sh          # skopeo, proot, xorriso …
     bash tooling/colab/toolchains.sh     # Go, Rust, clang, Flutter
 
-`center` ve `installer` derlenirken Cargo `ui` deposunu GitHub'dan alır.
+`center`, `apps` ve `installer` derlenirken Cargo `ui` deposunu GitHub'dan alır.
 
 ## 2. Parçalar
 
@@ -54,13 +55,16 @@ ya da taban değişince yeniden kurulur.
 
 ## 4. Kurulum ortamı
 
-    bash tooling/colab/parts.sh boot installer tooling
-    bash tooling/colab/build-iso.sh --full boot installer tooling
+    bash tooling/colab/parts.sh brand boot installer tooling memo-package
+    bash tooling/colab/build-iso.sh --full
     bash iso/tests/iso.sh /content/out/hale.iso
     bash iso/tests/iso.sh /content/out/hale-full.iso
 
-`hale.iso` sistemi kurulum sırasında indirir. `hale-full.iso` 3. adımdaki imajı taşır, internet istemez. `--full` yazmazsan yalnızca küçüğü oluşur. Sonrası:
-[Kurulum](install.md) ya da [Testler](testing.md#elle-denemek).
+`hale.iso` sistemi kurulum sırasında indirir. `hale-full.iso` 3. adımdaki imajı taşır, internet istemez. `--full` yazmazsan yalnızca küçüğü oluşur.
+İmaj için `parts.sh` ile zaten derlediğin parçaları yeniden derlemen gerekmez. Sonrası: [Kurulum](install.md) ya da [Testler](testing.md#elle-denemek).
+
+Yeni bir kurulum ortamı nadiren gerekir: internet varsa hepsi en yeni Hale'yi kurar. Kurulum programının kendisi değiştiğinde ya da içindeki imaj
+internetsiz kurulmayacak kadar eskidiğinde yenisinin zamanı gelmiştir.
 
 ## Tek bir parça
 
@@ -72,9 +76,9 @@ Her parçada aynı üç hedef var:
 
 | Parça | Ne ister? |
 |---|---|
-| `brand`, `core`, `boot`, `terminal`, `tooling` | Go 1.27 |
+| `brand`, `core`, `boot`, `terminal`, `design`, `tooling` | Go 1.27 |
 | `desktop`, `theme` | Go 1.27; denetimler için Qt araçları ve Plasma modülleri de |
-| `ui`, `center`, `installer` | Rust 1.90; `ui` için libinput, libudev, libxkbcommon ve PAM başlık dosyaları da |
+| `ui`, `center`, `apps`, `installer` | Rust 1.90; `ui` için libinput, libudev, libseat, libxkbcommon ve PAM başlık dosyaları da |
 | `guard` | Go ve clang |
 | `memo-package` | Go, bir C derleyicisi, GTK 3 ve Flutter |
 

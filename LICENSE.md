@@ -11,7 +11,7 @@
 Good to know:
 
 * In short: everybody may use, change and pass on Hale, also for money. Whoever passes on a changed Hale passes on its source under the same licence.
-* Every repository carries the text of its licence in `LICENSE`.
+* Every other repository carries the text of its licence in `LICENSE`; here they lie in `LICENSES`.
 * Fedora's packages, the applications from Flathub and the fonts keep the licences of their makers. The fonts
   embedded in `ui` are under the SIL Open Font License.
 * The texts are the official ones, unchanged: [GPL](https://www.gnu.org/licenses/gpl-3.0.txt) and

@@ -13,6 +13,7 @@
 | Kurulum ortamı | `iso/tests/iso.sh` | her yolla açılıyor mu, eksiği var mı, küçük mü |
 | Baştan sona kurulum | `tooling/vm/test-install.sh` | kurulum ortamından kurulu sisteme |
 | Kurulu sistem | `tooling/vm/check-system.sh` | içeriden: hizmetler, SELinux, güvenlik duvarı, haklar |
+| Bir insanın aldığı güncelleme | `tooling/vm/test-update.sh` | giriş yapar, güncellemeyi Hale Merkezi'nden alır, yeniden başlatır, her şeye yeniden bakar |
 
 GitHub her sürümü derler, imajı ve Memo'yu dener; öbür testler elle başlatılır.
 
@@ -44,6 +45,10 @@ bir disk için `vm/windows-disk.sh` dosyasına bak.
 
 ## Sürüm çıkmadan önce
 
-Her sürüm yayımlanmadan önce bir diske kurulup bir kez açılır: [Güncellemeler ve imza](updates.md#yeni-bir-sürüm).
+Her sürüm yayımlanmadan önce bir diske kurulup açılır, yayındaki Hale de onu güncelleme olarak alır: [Güncellemeler ve imza](updates.md#yeni-bir-sürüm).
+
+Bitmiş bir kurulum ortamı GitHub'ın makinelerinde denenir, hiçbir şey yayımlanmaz: [image](https://github.com/Hale-Linux/image/actions/workflows/try.yml)
+deposunda *Actions*, *Try*, *Run workflow*, kurulum ortamının adresiyle. Önce internetsiz kurulup Hale Merkezi'nden güncellenir, sonra internetle, bir de
+İngilizce kurulur. Her adımın resmi çalışmanın ekleri arasındadır.
 
 Senin raporun da işe yarar: Hale Merkezi'ndeki *Yardım* gerekeni toplar. Bkz. [Katkı](../CONTRIBUTING.md).
