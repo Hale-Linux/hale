@@ -34,11 +34,12 @@ In a virtual machine: [Testing](testing.md#try-it-by-hand).
 
 ## The pages
 
-One question per page. Enter goes on, Esc goes back, Tab moves inside the page. **Nothing is written to the disk
+One question per page. Enter goes on, Esc goes back, Tab moves inside the page, F2 changes between the dark and the light look. **Nothing is written to the disk
 before the last page.**
 
 1. **Language and keyboard**, with a field to try the keys, and the time zone.
    ![Language and keyboard](../pictures/installer-language.webp)
+   ![The same page in the light look](../pictures/installer-language-light.webp)
    *Internet* follows only when there is no connection: Wi-Fi, a cable, or a phone connected with USB.
 2. **Disk.** You see what is on each disk and what will become of it.
    ![The disk page](../pictures/installer-disk.webp)
@@ -82,15 +83,16 @@ door.
 |---|---|
 | Free | no account; what you write goes to free models on the internet, whose providers may keep it |
 | My own key | Google Gemini, OpenRouter, Groq, OpenAI, Anthropic Claude or xAI Grok, on their terms |
+| My subscription | ChatGPT or Claude. For ChatGPT you sign in during the installation, with your phone: the page shows a QR code, an address and a code. You can always put it off |
 | On this computer | the model is downloaded after the first login and runs here; from 8 GB of memory |
+| Using Memo through my own agent | Claude Code, OpenCode or Codex instead of Memo as the assistant, with everything Memo can do |
 | Decide later | Memo stays off and sends nothing |
 
-*Planned, being built now:*
+A Claude subscription follows after the first login, because Anthropic allows it only in its own program, Claude Code. Signing in to ChatGPT
+goes through an independent program that comes with Memo, not through one of OpenAI; companies may restrict such use of a subscription.
+A finished sign-in with a real account has not been tried yet.
 
-* Signing in to Memo **during the installation**, with a ChatGPT subscription: the page shows an address and a code for your phone. You can
-  always put it off. A Claude subscription follows after the first login, because Anthropic allows it only in its own program, Claude Code.
-* The newest Memo is fetched while installing. Without internet the one on the medium is used.
-* *Using Memo through my own agent*, such as Claude Code or OpenCode, instead of Memo as the assistant.
+The newest Memo is fetched while installing, once one is published. Without internet the one of the image is used.
 
 You can change your choice at any time in Memo. More in [Memo and other agents](memo.md).
 

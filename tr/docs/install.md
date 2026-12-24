@@ -34,11 +34,12 @@ Sanal makinede denemek için: [Testler](testing.md#elle-denemek).
 
 ## Sayfalar
 
-Her sayfada tek soru var. Enter ilerletir, Esc geri götürür, Tab sayfanın içinde gezdirir. **Son sayfaya kadar diske hiçbir
+Her sayfada tek soru var. Enter ilerletir, Esc geri götürür, Tab sayfanın içinde gezdirir, F2 koyu ve açık görünüm arasında geçirir. **Son sayfaya kadar diske hiçbir
 şey yazılmaz.**
 
 1. **Dil ve klavye.** Tuşları deneyebileceğin bir alan ve saat dilimi de burada.
    ![Dil ve klavye](../../pictures/installer-language.webp)
+   ![Aynı sayfa açık görünümde](../../pictures/installer-language-light.webp)
    *İnternet* sayfası yalnızca bağlantı yoksa çıkar: Wi-Fi, kablo ya da USB ile bağlanan bir telefon.
 2. **Disk.** Her diskte ne olduğunu ve ona ne olacağını görürsün.
    ![Disk sayfası](../../pictures/installer-disk.webp)
@@ -81,15 +82,16 @@ Yanında taşıdığın bir bilgisayar için iyi bir seçimdir. Disk parolası h
 |---|---|
 | Ücretsiz | hesap gerekmez; yazdıkların internetteki ücretsiz modellere gider, onları sunanlar bunları saklayabilir |
 | Kendi anahtarım | Google Gemini, OpenRouter, Groq, OpenAI, Anthropic Claude ya da xAI Grok; koşulları onlar belirler |
+| Aboneliğimle | ChatGPT ya da Claude. ChatGPT'ye kurulum sırasında telefonunla girersin: sayfa bir QR kod, bir adres ve bir kod gösterir. İstersen sonraya bırakırsın |
 | Bu bilgisayarda | model ilk girişten sonra iner ve burada çalışır; en az 8 GB bellek ister |
+| Memo'yu kendi yardımcımla kullanacağım | asistan olarak Memo yerine Claude Code, OpenCode ya da Codex; Memo'nun yapabildiği her şeyle |
 | Sonra karar ver | Memo kapalı kalır, hiçbir yere bir şey göndermez |
 
-*Planlanan, şu anda yapılıyor:*
+Claude aboneliğiyle giriş ilk oturumdan sonra yapılır, çünkü Anthropic aboneliğe yalnızca kendi programı Claude Code'da izin veriyor. ChatGPT'ye giriş
+OpenAI'ın değil, Memo'yla gelen bağımsız bir programın üzerinden yapılır; şirketler aboneliklerinin böyle kullanılmasını kısıtlayabilir.
+Gerçek bir hesapla sonuna kadar giriş henüz denenmedi.
 
-* Memo'ya **kurulum sırasında** ChatGPT aboneliğinle giriş yapmak: sayfa, telefonunda açacağın bir adres ve bir kod gösterecek. İstersen girişi
-  sonraya bırakabileceksin. Claude aboneliğiyle giriş ilk oturumdan sonra olacak, çünkü Anthropic aboneliğe yalnızca kendi programı Claude Code'da izin veriyor.
-* En yeni Memo'nun kurulum sırasında inmesi. İnternet yoksa kurulum ortamındaki kullanılacak.
-* Memo'yu yardımcı olarak kullanmak yerine Claude Code ya da OpenCode gibi *kendi yardımcınla kullanmak*.
+Yayımlandığında en yeni Memo da kurulum sırasında iner. İnternet yoksa imajdaki kullanılır.
 
 Seçimini istediğin zaman Memo'dan değiştirebilirsin. Devamı: [Memo ve diğer yardımcılar](memo.md).
 

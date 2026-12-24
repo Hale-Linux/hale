@@ -2,6 +2,13 @@
 
 *[English](../../docs/use.md) · [Genel bakış](../README.md)*
 
+## Giriş ekranı
+
+![Giriş ekranı](../../pictures/login-screen.webp)
+
+Parolanı yaz, Enter'a bas. Caps Lock açıksa alanın altında yazar; klavye düzeni sol altta durur. Bu ekran art arda üç kez açılamazsa
+yerine daha sade bir ekran gelir, yani kimse dışarıda kalmaz.
+
 ## Çizgi
 
 Her şey ekranın altındaki tek bir çizginin üzerinde durur: saat, komut alanı ve açık uygulamaların, ses ve ağ gibi küçük
@@ -68,7 +75,14 @@ Bilmekte yarar var:
 * Gerekçeyi isteyen program yazar; doğru olduğunu kanıtlamaz.
 * Bir istek beş dakika bekler. "Hayır" dediğin iş bir dakika boyunca yeniden sorulmaz.
 
-(Resimlerde *Kim istedi* satırı eski hâliyle duruyor. Artık "Memo'nun verdiği gerekçe" yazıyor.)
+(Parolalı resimde *Kim istedi* satırı eski hâliyle duruyor. Artık "Memo'nun verdiği gerekçe" yazıyor.)
+
+## Başka bir şey parolanı sorarsa
+
+Daha fazla yetki isteyen programlar, örneğin senin başlattığın bir kurucu, masaüstünde bir pencere açar. Kimin ne için istediği orada
+yazar. **Esc** vazgeçer.
+
+![Parola penceresi Caps Lock'un açık olduğunu söylüyor](../../pictures/password-window.webp)
 
 ## Hale Merkezi
 

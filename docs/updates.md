@@ -31,8 +31,8 @@ What comes from where:
 | the system, the desktop, Hale's programs, Memo | the image |
 | applications | Flathub, through *Discover* |
 
-*Planned, being built now:* Memo gets updates of its own, with a key of its own; the one in the image is then only the fallback. Nothing of it is
-published yet. More: [Memo and other agents](memo.md#how-it-is-updated).
+Memo also has updates of its own, with a key of its own; the one in the image is the fallback. Nothing of it is published yet. More:
+[Memo and other agents](memo.md#how-it-is-updated).
 
 ## Today
 

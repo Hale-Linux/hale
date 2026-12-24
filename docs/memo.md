@@ -60,31 +60,26 @@ loaded with the first question and let go when nobody has used it for a quarter 
 
 ## Other agents: Claude Code, OpenCode and the like
 
-Whoever prefers another agent can use it. **None of them comes installed.** Memo can lend them its abilities through
-MCP, the common protocol for such tools: web search, calendar, memory, skills. Connected by hand, in a terminal:
+Whoever prefers another agent can use it. **None of them comes installed.** Memo lends them its abilities through
+MCP, the common protocol for such tools: web search, calendar, memory, skills, and what Memo can do with this computer.
 
-    memo mcp install claude-code        # or codex, opencode, gemini, cursor, vscode, zed …
+* You can choose them on the Memo page of the installer. They are fetched from their makers after the first login.
+* An agent that you install later is connected to Memo by itself, within about a minute. If you undo the connection, it stays undone.
+  By hand: `memo mcp install claude-code` (or `codex`, `opencode`, `gemini`, `cursor`, `vscode`, `zed` …).
+* *Using Memo through my own agent* is a choice of its own in the installer: Memo then answers nothing itself and needs neither a model nor a
+  sign-in, and the agent has all of its abilities.
 
 An agent like that is a program of yours, not a part of Hale. It runs with your rights and, unlike Memo, has not given up gaining
 more: it can use `sudo` if you type your password. The guard does not watch it. What it wants from `haled` goes by the same rules and to
 the same approval screen, there as a program Hale may not know.
 
-*Planned, being built now:*
-
-* Choosing agents on the Memo page of the installer. They are then fetched from their makers after the first login.
-* Connecting an agent to Memo by itself as soon as it is installed. If you undo the connection, it stays undone.
-* Using Memo's abilities **only** through such an agent, without Memo as the assistant: a choice of its own in the installer, for which Memo
-  needs neither a model nor a sign-in.
-
 ## How it is updated
 
-**Today** Memo is part of the system image. A new version comes with a new version of the system, and going back takes the older Memo
-along.
+Memo has updates of its own, so that a new Memo needs neither a new system nor a new medium.
 
-**Planned, being built now:** Memo gets updates of its own, so that a new Memo needs neither a new system nor a new medium.
-
-* The newest Memo is fetched while Hale is being installed, and later by itself.
-* The Memo in the image stays as the fallback: for a computer without internet, or when a new version does not start.
-* Only versions signed with Memo's own key are accepted. That key does not exist yet, and nothing is published.
+* The newest Memo is fetched while Hale is being installed, and looked for once a day after that. It is used from the next start of the computer.
+* The Memo in the image is the fallback: for a computer without internet, or when a new version does not start.
+* Only versions signed with Memo's own key are accepted. **That key does not exist yet and nothing is published**, so for now everybody has
+  the Memo of the image. It was tried with a throwaway key and a server of our own.
 
 Your chats, memory and settings are in `~/.memo` and stay in every case. See [Updates and signing](updates.md).

@@ -4,6 +4,13 @@
 
 The pictures show the Turkish system. There, *Activity* is called *Akış* and *Hale Center* is *Hale Merkezi*.
 
+## The login screen
+
+![The login screen](../pictures/login-screen.webp)
+
+Type your password and press Enter. Below the field it says when Caps Lock is on; the keyboard layout is at the bottom left. If this screen
+ever fails three times in a row, a plainer one takes its place, so that nobody is locked out.
+
 ## The line
 
 Everything stands on one line at the bottom of the screen: the clock, the command field with your open apps, the
@@ -69,7 +76,14 @@ Good to know:
 * The reason shown was given by the program. It is not proof of anything.
 * A request waits for five minutes. After a "no" the same one is not asked again for a minute.
 
-(In the pictures the line *Who asked* still has older words. It now reads "The reason Memo gave".)
+(In the picture with the password the line *Who asked* still has older words. It now reads "The reason Memo gave".)
+
+## When something else asks for your password
+
+Programs that need more rights, such as an installer you started, bring a window on the desktop. It says who asks and for what. **Esc**
+refuses.
+
+![The password window says that Caps Lock is on](../pictures/password-window.webp)
 
 ## Hale Center
 

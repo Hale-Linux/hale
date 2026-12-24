@@ -10,8 +10,8 @@
 
 **Do I have to use Memo?** No. Choose *Decide later* while installing. Memo then stays off, and everything else works.
 
-**Can I use Claude Code or OpenCode instead?** Yes, install it like any other program; by hand it can also be connected to Memo. The installer will
-offer this later: [Other agents](memo.md#other-agents-claude-code-opencode-and-the-like).
+**Can I use Claude Code or OpenCode instead?** Yes. Choose it in the installer or install it later; it is connected to
+Memo by itself: [Other agents](memo.md#other-agents-claude-code-opencode-and-the-like).
 
 **What does Memo cost?** The free choice and a model on your computer cost nothing. With a key of your own you pay the provider by its terms.
 
@@ -40,7 +40,7 @@ and uses the simplest picture.
 
 **The installer opens again after the restart.** The medium is still in the computer. Take it out.
 
-**The password is not accepted.** Look whether Caps Lock is on and which keyboard layout is shown.
+**The password is not accepted.** Every password field says so when Caps Lock is on. Look also which keyboard layout is shown.
 
 **Hale does not start after an update.** Press Esc or F8 in the first second and choose *Previous version*.
 [More](use.md#going-back-to-an-older-version)

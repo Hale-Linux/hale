@@ -58,30 +58,25 @@ kullanılmazsa bellekten çıkar.
 ## Diğer yardımcılar: Claude Code, OpenCode ve benzerleri
 
 Başka bir yardımcıyı tercih eden onu kullanabilir. **Hiçbiri kurulu gelmez.** Memo kendi becerilerini onlara MCP ile, yani bu tür
-araçların ortak diliyle açabilir: internette arama, takvim, hafıza, beceriler. Elle bağlamak için terminalde:
+araçların ortak diliyle açar: internette arama, takvim, hafıza, beceriler ve Memo'nun bu bilgisayarda yapabildikleri.
 
-    memo mcp install claude-code        # ya da codex, opencode, gemini, cursor, vscode, zed …
+* Kurulumun Memo sayfasında seçebilirsin. Seçilenler ilk girişten sonra, yapımcılarının kendi adresinden iner.
+* Sonradan kurduğun bir yardımcı da yaklaşık bir dakika içinde Memo'ya kendiliğinden bağlanır. Bağlantıyı sen kaldırırsan yeniden kurulmaz.
+  Elle bağlamak için: `memo mcp install claude-code` (ya da `codex`, `opencode`, `gemini`, `cursor`, `vscode`, `zed` …).
+* *Memo'yu kendi yardımcımla kullanacağım* kurulumda ayrı bir seçenektir: Memo'nun kendisi soru yanıtlamaz, ne model ne giriş ister; yapabildiği
+  her şey seçtiğin yardımcının elinde olur.
 
 Böyle bir yardımcı Hale'nin parçası değil, senin kurduğun bir programdır. Senin haklarınla çalışır ve Memo'dan farklı olarak daha fazlasını
 edinmekten vazgeçmiş değildir: parolanı yazarsan `sudo` kullanabilir. Bekçi onu izlemez. `haled`'den istedikleri aynı kurallara uyar ve
 aynı onay ekranına gelir; orada Hale'nin tanımadığı bir program olarak görünebilir.
 
-*Planlanan, şu anda yapılıyor:*
-
-* Yardımcıları kurulumun Memo sayfasında seçebilmek. Seçilenler ilk girişten sonra, yapımcılarının kendi adresinden iner.
-* Kurulan bir yardımcının Memo'ya kendiliğinden bağlanması. Bağlantıyı sen kaldırırsan yeniden kurulmaz.
-* Memo'yu yardımcı olarak hiç kullanmadan becerilerinden **yalnızca** böyle bir yardımcıyla yararlanmak. Kurulumda ayrı bir seçenek olacak; Memo
-  bunun için ne model ne de giriş isteyecek.
-
 ## Nasıl güncellenir?
 
-**Bugün** Memo sistem imajının bir parçası. Yeni sürümü sistemin yeni sürümüyle gelir; önceki sürüme dönünce Memo da eskisine döner.
+Memo'nun kendi güncellemeleri var. Yeni bir Memo için ne yeni bir sistem ne de yeni bir kurulum ortamı gerekir.
 
-**Planlanan, şu anda yapılıyor:** Memo'nun kendi güncellemeleri olacak. Böylece yeni bir Memo için ne yeni bir sistem ne de yeni bir kurulum
-ortamı gerekecek.
-
-* En yeni Memo, Hale kurulurken indirilecek, sonra da kendiliğinden güncellenecek.
-* İmajdaki Memo yedek olarak kalacak: internet yoksa ya da yeni sürüm açılmazsa o çalışacak.
-* Yalnızca Memo'nun kendi anahtarıyla imzalanmış sürümler kabul edilecek. Bu anahtar henüz yok, yayımlanmış bir şey de yok.
+* En yeni Memo, Hale kurulurken iner; sonra da günde bir kez yenisi var mı diye bakılır. İnen sürüm, bilgisayarın bir sonraki açılışında kullanılır.
+* İmajdaki Memo yedektir: internet yoksa ya da yeni sürüm açılmazsa o çalışır.
+* Yalnızca Memo'nun kendi anahtarıyla imzalanmış sürümler kabul edilir. **Bu anahtar henüz yok, yayımlanmış bir şey de yok**; şimdilik herkes
+  imajdaki Memo'yu kullanır. Yol, tek kullanımlık bir anahtar ve kendi sunucumuzla denendi.
 
 Sohbetlerin, hafızan ve ayarların `~/.memo` klasöründedir, her durumda kalır. Bkz. [Güncellemeler ve imza](updates.md).

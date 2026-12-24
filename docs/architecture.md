@@ -70,5 +70,5 @@ The medium is a small live system without a desktop. `hale-installer` draws the 
 they talk JSON, and the engine can be used without the pages. The large medium also carries the image and hands it out on
 `127.0.0.1`, so that both media install in the same way.
 
-*Planned:* a small part of Memo on the medium for signing in, and the newest Memo fetched into the new system before the end
+A small part of Memo is on the medium for signing in, and the newest Memo is fetched into the new system before the end
 (`hale-memo-update`). See [Memo and other agents](memo.md#how-it-is-updated).

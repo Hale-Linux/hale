@@ -30,8 +30,8 @@ Ne nereden gelir?
 | sistem, masaüstü, Hale'nin programları, Memo | imajla |
 | uygulamalar | Flathub'dan, *Keşfet* ile |
 
-*Planlanan, şu anda yapılıyor:* Memo'nun kendi anahtarıyla imzalanan, kendi güncellemeleri olacak; imajdaki Memo o zaman yalnızca yedek olacak. Bunların hiçbiri
-henüz yayımlanmadı. Ayrıntısı: [Memo ve diğer yardımcılar](memo.md#nasıl-güncellenir).
+Memo'nun ayrıca kendi anahtarıyla imzalanan kendi güncellemeleri var; imajdaki Memo yedektir. Henüz bir şey yayımlanmadı. Ayrıntısı:
+[Memo ve diğer yardımcılar](memo.md#nasıl-güncellenir).
 
 ## Bugün
 

@@ -10,8 +10,8 @@
 
 **Memo'yu kullanmak zorunda mıyım?** Hayır. Kurulumda *Sonra karar ver*'i seç. Memo kapalı kalır, gerisi çalışır.
 
-**Yerine Claude Code ya da OpenCode kullanabilir miyim?** Evet, başka bir program gibi kurarsın; istersen elle Memo'ya da bağlarsın. Kurulum bunu
-ileride kendisi sunacak: [Diğer yardımcılar](memo.md#diğer-yardımcılar-claude-code-opencode-ve-benzerleri).
+**Yerine Claude Code ya da OpenCode kullanabilir miyim?** Evet. Kurulumda seç ya da sonradan kur; Memo'ya
+kendiliğinden bağlanır: [Diğer yardımcılar](memo.md#diğer-yardımcılar-claude-code-opencode-ve-benzerleri).
 
 **Memo ücretli mi?** Ücretsiz seçenek ve bilgisayarında çalışan model için para ödemezsin. Kendi anahtarınla sağlayıcının koşullarına göre ödersin.
 
@@ -39,7 +39,7 @@ değişiklikten sonra açılmayabilir; önce buna nasıl hazırlanacağını ö�
 
 **Yeniden başlatınca kurulum yine açılıyor.** Kurulum ortamı hâlâ takılı. Çıkar.
 
-**Parola kabul edilmiyor.** Caps Lock açık mı, ekranda hangi klavye düzeni yazıyor, bak.
+**Parola kabul edilmiyor.** Caps Lock açıksa her parola alanı bunu yazar. Ekranda hangi klavye düzeninin yazdığına da bak.
 
 **Güncellemeden sonra Hale açılmıyor.** İlk saniyede Esc ya da F8'e bas, *Önceki sürüm*'ü seç. [Ayrıntısı](use.md#önceki-sürüme-dönmek)
 
