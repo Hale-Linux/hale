@@ -54,7 +54,9 @@ itself needs 8 GB of memory or more; without one, Memo uses a model on the inter
 | | |
 |---|---|
 | [Installing](docs/install.md) | the media, the pages of the installer, next to Windows, encryption |
-| [Using Hale](docs/use.md) | command field, activity, approval screen, Hale Center, going back |
+| [Using Hale](docs/use.md) | command field, side panel, activity, approval screen, Hale Center, going back |
+| [Making Hale your own](docs/design.md) | by saying it, from a picture, ready designs, back to the default |
+| [Small apps](docs/apps.md) | Send, Free Up Space, Backup, First Steps |
 | [Memo and other agents](docs/memo.md) | what they may do, who decides, where your words go |
 | [Updates and signing](docs/updates.md) | how a new version arrives and how it will be signed |
 | [Questions and troubles](docs/faq.md) | short answers |
@@ -76,6 +78,8 @@ This one holds documents only. The code is kept by subject; every repository bui
 | [theme](https://github.com/Hale-Linux/theme) | colours, window frames, lock and logout screens, KDE's settings |
 | [brand](https://github.com/Hale-Linux/brand) | the visual rules, logo, icons, wallpapers, sounds |
 | [ui](https://github.com/Hale-Linux/ui) | the toolkit of Hale's own screens; approval screen, login screen, password window |
+| [design](https://github.com/Hale-Linux/design) | the design of a person: applies it, keeps it through updates, takes it back |
+| [apps](https://github.com/Hale-Linux/apps) | Send, Free Up Space, Backup, First Steps |
 | [center](https://github.com/Hale-Linux/center) | Hale Center: state, updates, Memo's rights, history, report |
 | [boot](https://github.com/Hale-Linux/boot) | boot screen, disk password, boot menu |
 | [terminal](https://github.com/Hale-Linux/terminal) | Alacritty and fish, set up for Hale |

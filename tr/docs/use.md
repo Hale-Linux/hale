@@ -23,7 +23,8 @@ Alanın başındaki halka durumu gösterir:
 | açık | Onayını bekliyor | sana bir şey soruluyor |
 | kırık | Olmadı | nedenini görmek için aç |
 
-Hale'nin gece ve gündüz olmak üzere iki görünümü var; günün saatine göre kendisi değişir.
+Hale'nin gece ve gündüz olmak üzere iki görünümü var; günün saatine göre kendisi değişir. Geri kalan her şeyi de değiştirebilirsin:
+[Hale'yi kendine göre yapmak](design.md).
 
 ## Komut alanı
 
@@ -39,12 +40,26 @@ Hale'nin gece ve gündüz olmak üzere iki görünümü var; günün saatine gö
 | Tuşlar | |
 |---|---|
 | Meta, Alt+Boşluk ya da Alt+F2 | komut alanı |
+| Meta+M | yan panel |
 | Meta+A | Akış |
 | Meta+C | takvim |
 | Meta+Alt+P | çizginin üzerinde Tab ya da oklarla gezinmek |
 | Ctrl+Alt+Shift+Esc | onay ekranı |
 
-Yeni uygulamalar *Keşfet*'ten gelir. İstersen Memo'ya söyle: "VLC kur".
+Yeni uygulamalar *Keşfet*'ten gelir. İstersen Memo'ya söyle: "VLC kur". Hale ile gelenler: [küçük uygulamalar](apps.md).
+
+Cevap geldikten sonraki iki dakika içinde yazdığın soru aynı sohbette sürer, sonrası yeni sohbet açar. Eskisine dönmek için sözüne
+**devam** ile başla: "devam, bir de sesini kıs".
+
+## Yan panel: uzun uzun konuşmak
+
+**Meta+M** ekranın solunda Memo ile konuştuğun bir panel açar. Açık pencerelerin kullanılabilir kalır, **Esc** paneli kapatır.
+
+* Sohbetlerin listede durur, birinden diğerine tıklayarak geçersin. Burada iki dakika kuralı yoktur.
+* Resim yapıştırabilir ya da sürükleyebilirsin.
+* En altta kiminle konuştuğun yazar. Tıklayınca Claude ya da Codex gibi başka bir yardımcı seçebilir, istersen onu ana yardımcın
+  yaparsın. Memo arkada bağlı kalır. Bir sohbet yardımcısını değiştirmez, yeni sohbet açılır. Ayrıntısı:
+  [Memo ve diğer yardımcılar](memo.md).
 
 ## Akış: neler oldu?
 
@@ -94,6 +109,7 @@ Komut alanına "Hale" yaz.
 |---|---|
 | Durum | her şey yolunda mı; sürüm, boş yer, bellek, güvenlik duvarı |
 | Güncellemeler | çalışan, sıradaki ve önceki sürüm |
+| Görünüm | hazır tasarımlar, gece ve gündüz, son değişiklikler, varsayılana dönüş |
 | Memo | Memo'nun ne kadar serbest olduğu; tek anahtarla sisteme erişimini hemen kesersin |
 | Geçmiş | yapılan her şey |
 | Yardım | bir sorun için rapor hazırlar; önce sen okursun, hiçbir yere gönderilmez |

@@ -53,7 +53,9 @@ istersen en az 8 GB bellek gerekir; istemezsen Memo internetteki bir modeli kull
 | | |
 |---|---|
 | [Kurulum](docs/install.md) | kurulum ortamları, kurulumun sayfaları, Windows'un yanına kurmak, şifreleme |
-| [Hale'yi kullanmak](docs/use.md) | komut alanı, Akış, onay ekranı, Hale Merkezi, önceki sürüme dönmek |
+| [Hale'yi kullanmak](docs/use.md) | komut alanı, yan panel, Akış, onay ekranı, Hale Merkezi, önceki sürüme dönmek |
+| [Hale'yi kendine göre yapmak](docs/design.md) | söyleyerek, resim göstererek, hazır tasarımlar, varsayılana dönüş |
+| [Küçük uygulamalar](docs/apps.md) | Aktar, Yer Aç, Yedek, İlk Adımlar |
 | [Memo ve diğer yardımcılar](docs/memo.md) | neler yapabilirler, kim karar verir, yazdıkların nereye gider |
 | [Güncellemeler ve imza](docs/updates.md) | yeni sürüm nasıl gelir, nasıl imzalanacak |
 | [Sorular ve sorunlar](docs/faq.md) | kısa yanıtlar |
@@ -75,6 +77,8 @@ Bu depoda yalnızca belgeler var. Kod, konusuna göre ayrı depolarda durur; her
 | [theme](https://github.com/Hale-Linux/theme) | renkler, pencere çerçeveleri, kilit ve çıkış ekranları, KDE ayarları |
 | [brand](https://github.com/Hale-Linux/brand) | görsel kurallar, logo, simgeler, duvar kâğıtları, sesler |
 | [ui](https://github.com/Hale-Linux/ui) | Hale'nin kendi ekranlarının çizim takımı; onay ekranı, giriş ekranı, parola penceresi |
+| [design](https://github.com/Hale-Linux/design) | kişinin tasarımı: uygular, güncellemelerde korur, geri alır |
+| [apps](https://github.com/Hale-Linux/apps) | Aktar, Yer Aç, Yedek, İlk Adımlar |
 | [center](https://github.com/Hale-Linux/center) | Hale Merkezi: durum, güncellemeler, Memo'nun yetkisi, geçmiş, rapor |
 | [boot](https://github.com/Hale-Linux/boot) | açılış ekranı, disk parolası, açılış menüsü |
 | [terminal](https://github.com/Hale-Linux/terminal) | Hale için ayarlanmış Alacritty ve fish |
