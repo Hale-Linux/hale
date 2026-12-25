@@ -11,7 +11,7 @@ with the next restart. The running system does not change.
 * A few minutes after the start and then every hour, Hale looks for a new version.
 * It is downloaded by itself when there is internet that is not paid by the byte and the battery is not low. Otherwise
   Hale Center says that there is one, and you can download it there. Only the layers that changed are fetched.
-* You are told once that it is ready. When you restart is up to you.
+* A message from Hale Center tells you once that it is ready, with a button that restarts the computer. When you do that is up to you.
 * The version before stays. Going back: [Using Hale](use.md#going-back-to-an-older-version).
 * A version that is older than the running one is never installed by itself.
 
@@ -49,8 +49,9 @@ installed Hale gets it.
 1. The workflow [Clock](https://github.com/Hale-Linux/image/actions/workflows/clock.yml) in `image` looks every ten minutes for a new tag and starts
    [Release](https://github.com/Hale-Linux/image/actions/workflows/release.yml).
 2. That one builds the image from the newest tags and tests it. In a virtual machine the new Hale has to start, and the published one has to take it as an
-   update and start again.
-3. It signs and publishes the image with the next number and its notes. This takes a little less than an hour.
+   update and start again. Then it is used as a person does: an old medium installs it, and an installed Hale takes it, in Hale Center and
+   by itself.
+3. Only when all of that went well is it published: signed, with the next number and its notes. This takes a little less than an hour.
 4. Computers find it within about an hour and fetch it by themselves, or at once with *Look for an update*. After the next restart it runs.
 
 Commits without a tag reach nobody. When something fails it is tried once more; if it fails again, nothing is published and an issue in `image` says

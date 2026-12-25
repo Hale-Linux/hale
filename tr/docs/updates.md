@@ -10,7 +10,7 @@ değildir: bilgisayar sonraki imajı indirir, çalışanın yanına koyar ve yen
 * Hale, açılıştan birkaç dakika sonra ve ardından saatte bir yeni sürüm arar.
 * Ücreti kullanıma göre yazılmayan bir internet varsa ve pil azalmamışsa yeni sürüm kendiliğinden iner. Öyle değilse Hale Merkezi yeni
   sürüm olduğunu söyler, oradan indirebilirsin. Yalnızca değişen katmanlar iner.
-* Hazır olunca bir kez haber verilir. Ne zaman yeniden başlatacağına sen karar verirsin.
+* Hazır olunca Hale Merkezi'nden bir bildirim gelir; içindeki düğme bilgisayarı yeniden başlatır. Ne zaman basacağına sen karar verirsin.
 * Önceki sürüm durur. Dönmek için: [Hale'yi kullanmak](use.md#önceki-sürüme-dönmek).
 * Çalışandan eski bir sürüm hiçbir zaman kendiliğinden kurulmaz.
 
@@ -48,8 +48,9 @@ gönder, kurulu her Hale onu alır.
 1. `image` deposundaki [Clock](https://github.com/Hale-Linux/image/actions/workflows/clock.yml) iş akışı on dakikada bir yeni etiket var mı diye bakar ve
    [Release](https://github.com/Hale-Linux/image/actions/workflows/release.yml) iş akışını başlatır.
 2. O da imajı en yeni etiketlerden derler ve dener. Sanal makinede hem yeni Hale açılmalı hem de yayındaki Hale onu güncelleme olarak alıp yeniden
-   açılmalıdır.
-3. İmzalar, sıradaki numarayla ve notlarıyla yayımlar. Hepsi bir saatten biraz kısa sürer.
+   açılmalıdır. Ardından bir insanın yapacağı gibi kullanılır: eski bir kurulum ortamı onu kurar, kurulu bir Hale de onu hem Hale
+   Merkezi'nden hem kendiliğinden alır.
+3. Ancak hepsi yolunda giderse yayımlanır: imzalı, sıradaki numarayla ve notlarıyla. Bütün bunlar bir saatten biraz kısa sürer.
 4. Bilgisayarlar onu yaklaşık bir saat içinde kendiliğinden bulup indirir, *Güncelleme ara* denirse hemen. Sonraki açılışta o çalışır.
 
 Etiketsiz commit kimseye ulaşmaz. Bir şey ters giderse bir kez daha denenir; yine olmazsa hiçbir şey yayımlanmaz, nedeni `image` deposuna kayıt olarak

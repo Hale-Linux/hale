@@ -12,10 +12,11 @@
 | İmaj | `image/tests/image.sh` | paketlenmeden önce 30'dan fazla denetim |
 | Kurulum ortamı | `iso/tests/iso.sh` | her yolla açılıyor mu, eksiği var mı, küçük mü |
 | Baştan sona kurulum | `tooling/vm/test-install.sh` | kurulum ortamından kurulu sisteme |
+| Kurulumun sayfaları | `tooling/vm/test-pages.sh` | aynısını klavyeyle, bir insanın yaptığı gibi yapar |
 | Kurulu sistem | `tooling/vm/check-system.sh` | içeriden: hizmetler, SELinux, güvenlik duvarı, haklar |
 | Bir insanın aldığı güncelleme | `tooling/vm/test-update.sh` | giriş yapar, güncellemeyi Hale Merkezi'nden alır, yeniden başlatır, her şeye yeniden bakar |
 
-GitHub her sürümü derler, imajı ve Memo'yu dener; öbür testler elle başlatılır.
+Her sürümde GitHub, değişen parçaların `make check`'ini, imajın ve Memo'nun testlerini ve son dört satırı çalıştırır. Öbürleri elle başlatılır.
 
 ## Elle denemek
 
@@ -45,10 +46,12 @@ bir disk için `vm/windows-disk.sh` dosyasına bak.
 
 ## Sürüm çıkmadan önce
 
-Her sürüm yayımlanmadan önce bir diske kurulup açılır, yayındaki Hale de onu güncelleme olarak alır: [Güncellemeler ve imza](updates.md#yeni-bir-sürüm).
+Her sürüm yayımlanmadan önce bir diske kurulup açılır, yayındaki Hale onu güncelleme olarak alır, eski bir kurulum ortamı da onu bir insanın
+yapacağı gibi kurar: sayfa sayfa, başka bir sistemin yanına ve şifreli diske. [Güncellemeler ve imza](updates.md#yeni-bir-sürüm).
 
 Bitmiş bir kurulum ortamı GitHub'ın makinelerinde denenir, hiçbir şey yayımlanmaz: [image](https://github.com/Hale-Linux/image/actions/workflows/try.yml)
-deposunda *Actions*, *Try*, *Run workflow*, kurulum ortamının adresiyle. Önce internetsiz kurulup Hale Merkezi'nden güncellenir, sonra internetle, bir de
-İngilizce kurulur. Her adımın resmi çalışmanın ekleri arasındadır.
+deposunda *Actions*, *Try*, *Run workflow*, kurulum ortamının adresiyle. İnternetsiz kurulup Hale Merkezi'nden güncellenir; internetle, sayfaları
+gezilerek, başka bir sistemin yanına, şifreli diske ve İngilizce kurulur; kurulu bir Hale de güncellemenin kendiliğinden gelmesini bekler. Her
+adımın resmi çalışmanın ekleri arasındadır.
 
 Senin raporun da işe yarar: Hale Merkezi'ndeki *Yardım* gerekeni toplar. Bkz. [Katkı](../CONTRIBUTING.md).
