@@ -6,7 +6,7 @@ Hale beta aşamasında. Başlamadan önce dosyalarını yedekle.
 
 ## İndirmek
 
-ISO [sitede](https://hale-linux.github.io/tr/#get), yaklaşık 2 GB. Sistemin tamamı içinde olduğu için internetsiz de kurabilirsin;
+ISO [sitede](https://hale.memocpp.com/tr/#get), yaklaşık 2 GB. Sistemin tamamı içinde olduğu için internetsiz de kurabilirsin;
 yalnızca uygulamalar ilk bağlantıyı bekler.
 
 Eskimez: internet varsa en yeni Hale'yi, en yeni Memo, uygulamalar ve ayarlarla kurar.

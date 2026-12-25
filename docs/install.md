@@ -6,7 +6,7 @@ Hale is in beta. Back up your files before you begin.
 
 ## Download
 
-The ISO is on [the website](https://hale-linux.github.io/#get), about 2 GB. The whole system is in it, so you can install without internet;
+The ISO is on [the website](https://hale.memocpp.com/#get), about 2 GB. The whole system is in it, so you can install without internet;
 only the apps then wait for the first connection.
 
 It does not get old: with internet it installs the newest Hale, with the newest Memo, apps and settings.
