@@ -90,8 +90,6 @@ Bilmekte yarar var:
 * Gerekçeyi isteyen program yazar; doğru olduğunu kanıtlamaz.
 * Bir istek beş dakika bekler. "Hayır" dediğin iş bir dakika boyunca yeniden sorulmaz.
 
-(Parolalı resimde *Kim istedi* satırı eski hâliyle duruyor. Artık "Memo'nun verdiği gerekçe" yazıyor.)
-
 ## Başka bir şey parolanı sorarsa
 
 Daha fazla yetki isteyen programlar, örneğin senin başlattığın bir kurucu, masaüstünde bir pencere açar. Kimin ne için istediği orada

@@ -91,8 +91,6 @@ Good to know:
 * The reason shown was given by the program. It is not proof of anything.
 * A request waits for five minutes. After a "no" the same one is not asked again for a minute.
 
-(In the picture with the password the line *Who asked* still has older words. It now reads "The reason Memo gave".)
-
 ## When something else asks for your password
 
 Programs that need more rights, such as an installer you started, bring a window on the desktop. It says who asks and for what. **Esc**
