@@ -123,10 +123,12 @@ The version before the last update stays on the computer. There are two ways bac
 
 * **From the desktop:** Hale Center, *Updates*, *Go back to it* next to the previous version. Approve, restart.
 * **When Hale does not start:** press **Esc** or **F8** in the first second after switching on and choose *Previous
-  version*. After a start that did not reach the login screen, the menu comes by itself.
+  version*. After a start that did not reach the login screen, the menu comes by itself. This choice counts for one
+  start: the newer version starts again with the next restart. Hale Center says so, and *Stay with this version* there
+  keeps the older one.
 
-The programs of the system go back. Your files, apps, password and settings stay. A computer that has never been
-updated has no older version.
+The programs of the system go back. Your files, apps, password and settings stay. The version that you went back from
+does not come again by itself, but the one after it does. A computer that has never been updated has no older version.
 
 ## In the terminal
 

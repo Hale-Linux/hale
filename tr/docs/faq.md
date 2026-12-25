@@ -42,7 +42,8 @@ değişiklikten sonra açılmayabilir; önce buna nasıl hazırlanacağını ö�
 
 **Parola kabul edilmiyor.** Caps Lock açıksa her parola alanı bunu yazar. Ekranda hangi klavye düzeninin yazdığına da bak.
 
-**Güncellemeden sonra Hale açılmıyor.** İlk saniyede Esc ya da F8'e bas, *Önceki sürüm*'ü seç. [Ayrıntısı](use.md#önceki-sürüme-dönmek)
+**Güncellemeden sonra Hale açılmıyor.** İlk saniyede Esc ya da F8'e bas, *Önceki sürüm*'ü seç. Kalıcı olsun istiyorsan Hale Merkezi,
+*Güncellemeler*'de *Bu sürümde kal* de. [Ayrıntısı](use.md#önceki-sürüme-dönmek)
 
 **Memo bekliyor ama soru göremiyorum.** Ctrl+Alt+Shift+Esc'e bas. İstek beş dakika sonra düşer; o zaman Memo'dan yeniden iste.
 

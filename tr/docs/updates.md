@@ -8,8 +8,8 @@ Hale tek bir imajdır; konteyner imajlarına benzer, ama bilgisayar doğrudan on
 değildir: bilgisayar sonraki imajı indirir, çalışanın yanına koyar ve yeniden başlayınca onunla açılır. Çalışan sistem değişmez.
 
 * Hale, açılıştan birkaç dakika sonra ve ardından saatte bir yeni sürüm arar.
-* Ücreti kullanıma göre yazılmayan bir internet varsa ve pil azalmamışsa yeni sürüm kendiliğinden iner. Yalnızca değişen katmanlar
-  indirilir.
+* Ücreti kullanıma göre yazılmayan bir internet varsa ve pil azalmamışsa yeni sürüm kendiliğinden iner. Öyle değilse Hale Merkezi yeni
+  sürüm olduğunu söyler, oradan indirebilirsin. Yalnızca değişen katmanlar iner.
 * Hazır olunca bir kez haber verilir. Ne zaman yeniden başlatacağına sen karar verirsin.
 * Önceki sürüm durur. Dönmek için: [Hale'yi kullanmak](use.md#önceki-sürüme-dönmek).
 * Çalışandan eski bir sürüm hiçbir zaman kendiliğinden kurulmaz.

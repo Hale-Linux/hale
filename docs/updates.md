@@ -9,8 +9,8 @@ is not a pile of packages: the computer fetches the next image, puts it beside t
 with the next restart. The running system does not change.
 
 * A few minutes after the start and then every hour, Hale looks for a new version.
-* It is downloaded by itself when there is internet that is not paid by the byte and the battery is not low. Only the
-  layers that changed are fetched.
+* It is downloaded by itself when there is internet that is not paid by the byte and the battery is not low. Otherwise
+  Hale Center says that there is one, and you can download it there. Only the layers that changed are fetched.
 * You are told once that it is ready. When you restart is up to you.
 * The version before stays. Going back: [Using Hale](use.md#going-back-to-an-older-version).
 * A version that is older than the running one is never installed by itself.

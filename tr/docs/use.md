@@ -122,10 +122,11 @@ Son güncellemeden önceki sürüm bilgisayarda kalır. Ona dönmenin iki yolu v
 
 * **Masaüstünden:** Hale Merkezi, *Güncellemeler*, önceki sürümün yanında *Bu sürüme dön*. Onayla, yeniden başlat.
 * **Hale açılmıyorsa:** bilgisayarı açtıktan sonraki ilk saniyede **Esc** ya da **F8**'e bas, *Önceki sürüm*'ü seç. Son açılış giriş
-  ekranına ulaşamadıysa menü kendiliğinden gelir.
+  ekranına ulaşamadıysa menü kendiliğinden gelir. Bu seçim tek açılış içindir: bilgisayar bir daha başlayınca yeni sürüm yine açılır. Hale
+  Merkezi bunu söyler; orada *Bu sürümde kal* dersen eski sürüm kalıcı olur.
 
-Sistemin programları eski sürümüne döner. Dosyaların, uygulamaların, parolan ve ayarların kalır. Hiç güncellenmemiş bir bilgisayarda önceki
-sürüm yoktur.
+Sistemin programları eski sürümüne döner. Dosyaların, uygulamaların, parolan ve ayarların kalır. Döndüğün sürüm kendiliğinden geri gelmez,
+ondan sonraki gelir. Hiç güncellenmemiş bir bilgisayarda önceki sürüm yoktur.
 
 ## Terminalde
 

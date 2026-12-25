@@ -43,8 +43,8 @@ and uses the simplest picture.
 
 **The password is not accepted.** Every password field says so when Caps Lock is on. Look also which keyboard layout is shown.
 
-**Hale does not start after an update.** Press Esc or F8 in the first second and choose *Previous version*.
-[More](use.md#going-back-to-an-older-version)
+**Hale does not start after an update.** Press Esc or F8 in the first second and choose *Previous version*. To keep it, open
+Hale Center, *Updates*, and choose *Stay with this version*. [More](use.md#going-back-to-an-older-version)
 
 **Memo waits, but I see no question.** Press Ctrl+Alt+Shift+Esc. A request ends after five minutes; ask Memo again.
 
