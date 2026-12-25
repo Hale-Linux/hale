@@ -4,30 +4,39 @@
 
 Hale beta aşamasında. Başlamadan önce dosyalarını yedekle.
 
-## İki kurulum ortamı
+## İndirmek
 
-| | küçük, `hale.iso` | büyük, `hale-full.iso` |
-|---|---|---|
-| Boyut | yaklaşık 0,4 GB | yaklaşık 2 GB |
-| Sistem | kurulurken iner, yaklaşık 1,5 GB | ortamın içinde |
-| İnternet | gerekir | gerekmez; uygulamalar ilk bağlantıda gelir |
+ISO [sitede](https://hale-linux.github.io/tr/#get), yaklaşık 2 GB. Sistemin tamamı içinde olduğu için internetsiz de kurabilirsin;
+yalnızca uygulamalar ilk bağlantıyı bekler.
 
-Kurulum ortamı eskimez: internet varsa ikisi de en yeni Hale'yi, en yeni Memo, uygulamalar ve ayarlarla kurar.
+Eskimez: internet varsa en yeni Hale'yi, en yeni Memo, uygulamalar ve ayarlarla kurar.
+
+Dosyanın sağlam indiğini görmek için sayısını sitedeki *SHA-256* sayısıyla karşılaştır:
+
+| | |
+|---|---|
+| Windows, PowerShell'de | `Get-FileHash hale-*.iso` |
+| Linux, terminalde | `sha256sum hale-*.iso` |
 
 ## USB belleğe yazmak
 
-Bellekteki her şey silinir. Linux'ta:
+Bellekteki her şey silinir. ISO'yu belleğe kopyalamak yetmez, yazdırmak gerekir.
 
-    sha256sum -c hale-full.iso.sha256
+**Windows'ta** [Rufus](https://rufus.ie/tr/) ya da [Fedora Media Writer](https://fedoraproject.org/workstation/download) kullan. ISO'yu ve belleği
+seç. Rufus nasıl yazacağını sorarsa *DD Yansısı modunda yazdır* seçeneğini işaretle.
+
+**Linux'ta** da Fedora Media Writer olur, ya da terminal:
+
     lsblk -o NAME,SIZE,MODEL                      # bellek hangisi?
-    sudo dd if=hale-full.iso of=/dev/sdX bs=4M status=progress conv=fsync
+    sudo dd if=hale-SÜRÜM.iso of=/dev/sdX bs=4M status=progress conv=fsync
 
-`/dev/sdX` belleğin tamamıdır, `/dev/sdX1` gibi bir bölümü değil. Derleme, `.sha256` dosyasına derleme makinesindeki yolu
-yazar; denetim dosyayı bulamazsa sayıyı gözle karşılaştır.
+`/dev/sdX` belleğin tamamıdır, `/dev/sdX1` gibi bir bölümü değil.
 
-Kurulum ortamı USB bellek, CD, UEFI, Secure Boot ve BIOS için hazırlanır; ortamı denetleyen test hepsine tek tek bakar.
+**Ondan başlatmak:** bellek takılıyken bilgisayarı yeniden başlat. Eski sistemin açılırsa belleği bilgisayarın açılış menüsünden seç. Menünün
+tuşu çoğu bilgisayarda F12, F11, F9 ya da Esc'tir, açar açmaz basılır. Secure Boot açık kalabilir.
 
-Sanal makinede denemek için: [Testler](testing.md#elle-denemek).
+Sanal makinede denemek için: [Testler](testing.md#elle-denemek). Sistemi kurarken indiren 0,4 GB'lık küçük bir ISO da var; o,
+[Hale'yi kendin derlediğinde](building.md) çıkar.
 
 ## Sayfalar
 

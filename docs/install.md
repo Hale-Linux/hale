@@ -4,31 +4,39 @@
 
 Hale is in beta. Back up your files before you begin.
 
-## The two media
+## Download
 
-| | small, `hale.iso` | large, `hale-full.iso` |
-|---|---|---|
-| Size | about 0.4 GB | about 2 GB |
-| The system | is downloaded while installing, about 1.5 GB | is on the medium |
-| Internet | needed | not needed; apps follow with the first connection |
+The ISO is on [the website](https://hale-linux.github.io/#get), about 2 GB. The whole system is in it, so you can install without internet;
+only the apps then wait for the first connection.
 
-A medium does not get old: with internet, both install the newest Hale, with the newest Memo, apps and settings.
+It does not get old: with internet it installs the newest Hale, with the newest Memo, apps and settings.
+
+To see whether it arrived undamaged, compare its number with the one under *SHA-256* on the website:
+
+| | |
+|---|---|
+| Windows, in PowerShell | `Get-FileHash hale-*.iso` |
+| Linux, in a terminal | `sha256sum hale-*.iso` |
 
 ## Onto a USB stick
 
-Everything on the stick is erased. On Linux:
+Everything on the stick is erased. It is not enough to copy the ISO onto it.
 
-    sha256sum -c hale-full.iso.sha256
+**On Windows** take [Rufus](https://rufus.ie) or [Fedora Media Writer](https://fedoraproject.org/workstation/download). Choose the ISO and the
+stick. If Rufus asks how to write it, choose *Write in DD Image mode*.
+
+**On Linux** Fedora Media Writer does it too, or a terminal:
+
     lsblk -o NAME,SIZE,MODEL                      # which one is the stick?
-    sudo dd if=hale-full.iso of=/dev/sdX bs=4M status=progress conv=fsync
+    sudo dd if=hale-VERSION.iso of=/dev/sdX bs=4M status=progress conv=fsync
 
-`/dev/sdX` stands for the whole stick, not for a partition such as `/dev/sdX1`. The build writes the path of the
-build machine into the `.sha256` file; if the check does not find the medium, compare the number by eye.
+`/dev/sdX` stands for the whole stick, not for a partition such as `/dev/sdX1`.
 
-The medium is made for USB sticks, CDs, UEFI, Secure Boot and BIOS, and the check of the medium looks for each
-of them.
+**Start from it:** leave the stick in and restart. If your old system comes up, choose the stick in the computer's boot menu. The key for it
+is often F12, F11, F9 or Esc, right after switching on. Secure Boot can stay on.
 
-In a virtual machine: [Testing](testing.md#try-it-by-hand).
+In a virtual machine: [Testing](testing.md#try-it-by-hand). A smaller ISO of 0.4 GB, which downloads the system while installing, comes out
+when you [build Hale yourself](building.md).
 
 ## The pages
 
